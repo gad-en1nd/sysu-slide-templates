@@ -242,12 +242,13 @@
   },
   {
    "id": "bus-red-2023",
-   "name": "管理学院 PPT 模板（红色系）",
+   "name": "管理学院 PPT 模板（红色系·党建）",
    "unit": "中山大学管理学院",
    "unit_type": "school",
    "official": "official",
    "category": [
-    "general"
+    "general",
+    "party"
    ],
    "format": "archive",
    "aspect": "4:3",
@@ -845,7 +846,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "colors": [
     "绿"
    ],
@@ -861,7 +862,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/sysu-centennial-green/preview/cover.webp",
+    "thumb": "templates/sysu-centennial-green/preview/thumb.webp",
+    "pages": "templates/sysu-centennial-green/preview/pages.webp"
+   }
   },
   {
    "id": "sysu-centennial-red",
@@ -874,7 +879,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "colors": [
     "红"
    ],
@@ -890,7 +895,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/sysu-centennial-red/preview/cover.webp",
+    "thumb": "templates/sysu-centennial-red/preview/thumb.webp",
+    "pages": "templates/sysu-centennial-red/preview/pages.webp"
+   }
   },
   {
    "id": "sysu-league-collection-2025",
@@ -992,7 +1001,7 @@
     "institutional"
    ],
    "format": "archive",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "医院官网",
    "get": "direct",
    "links": {
@@ -1006,7 +1015,11 @@
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
    "notes": "业务用途模板（伦理审查汇报），非视觉 VI 模板；与上一套同页。",
-   "preview": {}
+   "preview": {
+    "cover": "templates/sysucc-ethics-progress/preview/cover.webp",
+    "thumb": "templates/sysucc-ethics-progress/preview/thumb.webp",
+    "pages": "templates/sysucc-ethics-progress/preview/pages.webp"
+   }
   },
   {
    "id": "sysucc-ethics-review",
@@ -1018,7 +1031,7 @@
     "institutional"
    ],
    "format": "archive",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "医院官网",
    "get": "direct",
    "links": {
@@ -1032,7 +1045,11 @@
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
    "notes": "业务用途模板（伦理审查汇报），非视觉 VI 模板；页面日期 2021-12-07。",
-   "preview": {}
+   "preview": {
+    "cover": "templates/sysucc-ethics-review/preview/cover.webp",
+    "thumb": "templates/sysucc-ethics-review/preview/thumb.webp",
+    "pages": "templates/sysucc-ethics-review/preview/pages.webp"
+   }
   },
   {
    "id": "sysuexam-pptx",

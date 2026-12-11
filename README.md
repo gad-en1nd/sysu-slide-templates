@@ -5,9 +5,9 @@
 
 **[🖼 打开图库（可筛选）](https://gad-en1nd.github.io/sysu-slide-templates/)** · [提交新模板](https://github.com/gad-en1nd/sysu-slide-templates/issues/new?template=submit-template.yml) · [贡献指南](CONTRIBUTING.md)
 
-共 **41** 个模板，25 个已有预览图。🟢 官方 12；🟡 半官方 2；🔵 社区 24；⚪ 商业 3。
+共 **41** 个模板，29 个已有预览图。🟢 官方 12；🟡 半官方 2；🔵 社区 24；⚪ 商业 3。
 
-用途：通用 28、学术汇报 10、答辩 6、业务 3、校庆 3、开题 2、课程 1、党建 1。 格式：Beamer 19、PPTX 14、压缩包 6、Typst 1、HTML 1。
+用途：通用 28、学术汇报 10、答辩 6、业务 3、校庆 3、党建 2、开题 2、课程 1。 格式：Beamer 19、PPTX 14、压缩包 6、Typst 1、HTML 1。
 
 **来源标注**：🟢 官方＝学校、学院、附属医院官网或官方公众号发布；🟡 半官方＝经官方渠道转发但作者声明非官方，或由团委等校内组织整理；🔵 社区＝学生、校友的开源或个人分享；⚪ 商业＝模板站上的免费模板（付费模板不收录）。
 
@@ -19,8 +19,8 @@
 
 | 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取方式 | 链接 |
 |---|---|---|---|---|---|---|---|
-| 预览待补 | **百年校庆主题 PPT 模板（绿色）**<br><sub>`sysu-centennial-green`</sub> | 中山大学 | 🟢 官方 | 校庆 / 通用 | PPTX | 直接下载 | [来源](https://sysu100.sysu.edu.cn/info/1301/8571.htm) · [下载](https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395) |
-| 预览待补 | **百年校庆主题 PPT 模板（红色）**<br><sub>`sysu-centennial-red`</sub> | 中山大学 | 🟢 官方 | 校庆 / 通用 | PPTX | 直接下载 | [来源](https://sysu100.sysu.edu.cn/info/1301/8571.htm) · [下载](https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260396) |
+| [<img src="templates/sysu-centennial-green/preview/thumb.webp" width="200">](templates/sysu-centennial-green/preview/cover.webp) | **百年校庆主题 PPT 模板（绿色）**<br><sub>`sysu-centennial-green`</sub> | 中山大学 | 🟢 官方 | 校庆 / 通用 | PPTX | 直接下载 | [来源](https://sysu100.sysu.edu.cn/info/1301/8571.htm) · [下载](https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395) |
+| [<img src="templates/sysu-centennial-red/preview/thumb.webp" width="200">](templates/sysu-centennial-red/preview/cover.webp) | **百年校庆主题 PPT 模板（红色）**<br><sub>`sysu-centennial-red`</sub> | 中山大学 | 🟢 官方 | 校庆 / 通用 | PPTX | 直接下载 | [来源](https://sysu100.sysu.edu.cn/info/1301/8571.htm) · [下载](https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260396) |
 | 预览待补 | **2025 年中大新学期 PPT 模板（红 / 绿 / 蓝 / 逸仙魔法学院）**<br><sub>`sysu-newterm-2025`</sub> | 中山大学党委宣传部 | 🟢 官方 | 通用 | PPTX | 公众号领取：关注“中山大学”公众号，发送“中山大学2025年ppt模版” | [来源](https://news.qq.com/rain/a/LNK2025030400174200) |
 | 预览待补 | **2026 年中大专属 PPT 模板（绿 / 蓝 / 红）**<br><sub>`sysu-newterm-2026`</sub> | 中山大学党委宣传部 | 🟢 官方 | 通用 / 学术汇报 / 党建 | PPTX | 公众号领取：关注“中山大学”或“中大晓萱”公众号，后台回复“2026PPT” | [来源](https://mp.weixin.qq.com/s?__biz=MzkzNDk0Mjc1Ng==&mid=2247488589&idx=1&sn=6b105513bd8922b0e278b286eb8122ab&chksm=c39983f0c0a90b8bd18e67351c8c26f4d416c34f37ceb9b046c76f4ac86f0db73c28641328d8) |
 | 预览待补 | **百年校庆 PPT 模板 4.0**<br><sub>`sysu-centennial-4`</sub> | 中山大学 | 🟡 半官方 | 校庆 | PPTX | 公众号领取：关注“中大学工”公众号，后台回复“山高水长” | [来源](https://mp.weixin.qq.com/s?__biz=MzU0MTAzMTYyNA==&mid=2247648057&idx=2&sn=abc6fc2de69d2e3b87bcaba63e7b1ac6&chksm=fac7f96dfb722c3e16ae70643921c22668a4887ce4fd899d2f8b52267515ae1bcdb338bacb27) |
@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|---|---|
 | [<img src="templates/bus-blue-2020/preview/thumb.webp" width="200">](templates/bus-blue-2020/preview/cover.webp) | **管理学院 PPT 模板（蓝色系）**<br><sub>`bus-blue-2020`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 | 压缩包 | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E8%89%B2%E7%B3%BB.rar) |
 | [<img src="templates/bus-bluegreen-2020/preview/thumb.webp" width="200">](templates/bus-bluegreen-2020/preview/cover.webp) | **管理学院 PPT 模板（蓝绿系）**<br><sub>`bus-bluegreen-2020`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 | PPTX | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx) |
-| [<img src="templates/bus-red-2023/preview/thumb.webp" width="200">](templates/bus-red-2023/preview/cover.webp) | **管理学院 PPT 模板（红色系）**<br><sub>`bus-red-2023`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 | 压缩包 | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2023-09/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E7%BA%A2%E8%89%B2%E7%B3%BB.rar) |
+| [<img src="templates/bus-red-2023/preview/thumb.webp" width="200">](templates/bus-red-2023/preview/cover.webp) | **管理学院 PPT 模板（红色系·党建）**<br><sub>`bus-red-2023`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 / 党建 | 压缩包 | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2023-09/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E7%BA%A2%E8%89%B2%E7%B3%BB.rar) |
 | [<img src="templates/bus-green-2024/preview/thumb.webp" width="200">](templates/bus-green-2024/preview/cover.webp) | **管理学院 PPT 模板（绿色）**<br><sub>`bus-green-2024`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 | PPTX | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2024-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%E6%A8%A1%E7%89%88-%E7%BB%BF%E8%89%B2-%E5%8E%8B%E7%BC%A9%E7%89%88.pptx) |
 | [<img src="templates/bus-orange-2024/preview/thumb.webp" width="200">](templates/bus-orange-2024/preview/cover.webp) | **管理学院 PPT 模板（橙色）**<br><sub>`bus-orange-2024`</sub> | 中山大学管理学院 | 🟢 官方 | 通用 | PPTX | 直接下载 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2024-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%E6%A8%A1%E7%89%88-%E6%A9%99%E8%89%B2-%E5%8E%8B%E7%BC%A9%E7%89%88.pptx) |
 | [<img src="templates/spa-destiny-beamer/preview/thumb.webp" width="200">](templates/spa-destiny-beamer/preview/cover.webp) | **Destiny200424/Beamer_sysu_spa_models** ⭐12<br><sub>`spa-destiny-beamer`</sub> | 中山大学物理与天文学院 | 🔵 社区 | 通用 / 学术汇报 | Beamer | 代码仓库 | [来源](https://github.com/Destiny200424/Beamer_sysu_spa_models) |
@@ -68,8 +68,8 @@
 | 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取方式 | 链接 |
 |---|---|---|---|---|---|---|---|
 | [<img src="templates/fah-ethics-review/preview/thumb.webp" width="200">](templates/fah-ethics-review/preview/cover.webp) | **12、伦理审查上会PPT模板**<br><sub>`fah-ethics-review`</sub> | 中山大学附属第一医院 | 🟢 官方 | 业务 | 压缩包 | 直接下载 | [来源](https://www.fahsysu.org.cn/article/12054) · [下载](https://www.fahsysu.org.cn/sites/1h.prod.sysucloud1.sysu.edu.cn/files/attachments/105615.rar) |
-| 预览待补 | **伦理会议汇报PPT模板（PD、SAE、研究进展，仅供参考）**<br><sub>`sysucc-ethics-progress`</sub> | 中山大学肿瘤防治中心 | 🟢 官方 | 业务 | 压缩包 | 直接下载 | [来源](https://sysucc.org.cn/node/255) · [下载](https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88PD%E3%80%81SAE%E3%80%81%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip) |
-| 预览待补 | **伦理会议汇报PPT模板（初审、复审、修正案，仅供参考）**<br><sub>`sysucc-ethics-review`</sub> | 中山大学肿瘤防治中心 | 🟢 官方 | 业务 | 压缩包 | 直接下载 | [来源](https://sysucc.org.cn/node/255) · [下载](https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88%E5%88%9D%E5%AE%A1%E3%80%81%E5%A4%8D%E5%AE%A1%E3%80%81%E4%BF%AE%E6%AD%A3%E6%A1%88%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip) |
+| [<img src="templates/sysucc-ethics-progress/preview/thumb.webp" width="200">](templates/sysucc-ethics-progress/preview/cover.webp) | **伦理会议汇报PPT模板（PD、SAE、研究进展，仅供参考）**<br><sub>`sysucc-ethics-progress`</sub> | 中山大学肿瘤防治中心 | 🟢 官方 | 业务 | 压缩包 | 直接下载 | [来源](https://sysucc.org.cn/node/255) · [下载](https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88PD%E3%80%81SAE%E3%80%81%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip) |
+| [<img src="templates/sysucc-ethics-review/preview/thumb.webp" width="200">](templates/sysucc-ethics-review/preview/cover.webp) | **伦理会议汇报PPT模板（初审、复审、修正案，仅供参考）**<br><sub>`sysucc-ethics-review`</sub> | 中山大学肿瘤防治中心 | 🟢 官方 | 业务 | 压缩包 | 直接下载 | [来源](https://sysucc.org.cn/node/255) · [下载](https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88%E5%88%9D%E5%AE%A1%E3%80%81%E5%A4%8D%E5%AE%A1%E3%80%81%E4%BF%AE%E6%AD%A3%E6%A1%88%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip) |
 
 ## 相关资源
 

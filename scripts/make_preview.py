@@ -9,7 +9,7 @@
 
 依赖的命令行工具（CI 里用 apt 装）：soffice、pdftoppm、unar、git、latexmk、google-chrome。
 """
-import argparse, glob, os, shutil, subprocess, sys, tempfile, urllib.parse, urllib.request
+import argparse, glob, http.cookiejar, os, shutil, subprocess, sys, tempfile, urllib.parse, urllib.request
 from PIL import Image
 from common import ROOT, load_all, save_meta, has_preview
 
@@ -23,10 +23,22 @@ def run(cmd, cwd=None, timeout=600):
     subprocess.run(cmd, cwd=cwd, check=True, timeout=timeout)
 
 
-def download(url, dest):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as f:
+MAGIC = {".pptx": b"PK", ".zip": b"PK", ".rar": b"Rar!", ".pdf": b"%PDF"}
+
+
+def download(url, dest, referer=None):
+    """带 Cookie 的下载（部分学校站点的附件要先拿到会话 Cookie 才能下），并检查文件头。"""
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    headers = {"User-Agent": UA}
+    if referer:
+        headers["Referer"] = referer
+    with opener.open(urllib.request.Request(url, headers=headers), timeout=300) as r, open(dest, "wb") as f:
         shutil.copyfileobj(r, f)
+    want = MAGIC.get(os.path.splitext(dest)[1].lower())
+    with open(dest, "rb") as f:
+        head = f.read(8)
+    if want and not head.startswith(want):
+        raise RuntimeError(f"下载到的不是 {os.path.splitext(dest)[1]} 文件（开头是 {head!r}），可能被站点拦截")
     return dest
 
 
@@ -35,17 +47,51 @@ def raw_url(repo, path):
 
 
 def pptx_to_pdf(src, work):
-    run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", work, src], timeout=300)
-    return os.path.join(work, os.path.splitext(os.path.basename(src))[0] + ".pdf")
+    out = os.path.join(work, os.path.splitext(os.path.basename(src))[0] + ".pdf")
+    if shutil.which("soffice"):
+        run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", work, src], timeout=600)
+    elif sys.platform == "darwin" and os.path.exists("/Applications/Microsoft PowerPoint.app"):
+        # 本机没有 LibreOffice 时用 PowerPoint 导出（渲染比 LibreOffice 更准）
+        # PowerPoint 不能同时打开两个同名文件，且失败后可能留下弹窗：先关掉所有文稿，用唯一文件名
+        import uuid
+        uniq = os.path.join(work, f"pv-{uuid.uuid4().hex[:8]}.pptx")
+        shutil.copy(src, uniq)
+        script = f'''tell application "Microsoft PowerPoint"
+  close every presentation saving no
+  open POSIX file "{uniq}"
+  delay 3
+  set p to presentation 1
+  save p in POSIX file "{os.path.abspath(out)}" as save as PDF
+  close p saving no
+end tell'''
+        run(["osascript", "-e", script], timeout=600)
+    else:
+        raise RuntimeError("没有 soffice，也没有 PowerPoint，无法转换 pptx")
+    return out
 
 
 def pdf_pages(pdf, work, first=1, last=7, tag="p"):
     prefix = os.path.join(work, tag)
-    run(["pdftoppm", "-r", "110", "-png", "-f", str(first), "-l", str(last), pdf, prefix])
-    return sorted(glob.glob(prefix + "*.png"))
+    if shutil.which("pdftoppm"):
+        run(["pdftoppm", "-r", "110", "-png", "-f", str(first), "-l", str(last), pdf, prefix])
+        return sorted(glob.glob(prefix + "*.png"))
+    import fitz  # 本机没有 poppler 时用 PyMuPDF
+    doc, out = fitz.open(pdf), []
+    for i in range(first - 1, min(last, doc.page_count)):
+        f = f"{prefix}-{i + 1:03d}.png"
+        doc[i].get_pixmap(dpi=110).save(f)
+        out.append(f)
+    return out
 
 
 def pick_slides(root):
+    # 有的压缩包里装的是解开的 pptx 内部结构（[Content_Types].xml + ppt/），重新打包成 pptx
+    for ct in glob.glob(f"{root}/**/[[]Content_Types[]].xml", recursive=True):
+        base = os.path.dirname(ct)
+        if os.path.isdir(os.path.join(base, "ppt")):
+            out = shutil.make_archive(os.path.join(os.path.dirname(root), "repacked"), "zip", base)
+            os.rename(out, out[:-4] + ".pptx")
+            return out[:-4] + ".pptx"
     cands = [p for ext in ("pptx", "ppt", "potx", "pdf") for p in glob.glob(f"{root}/**/*.{ext}", recursive=True)]
     cands = [p for p in cands if "__MACOSX" not in p]
     if not cands:
@@ -57,15 +103,19 @@ def collect_images(meta, work):
     """返回按顺序排列的页面图片路径列表。"""
     s = meta["preview_source"]
     t = s["type"]
-    fetch = lambda path, name: download(raw_url(s["repo"], path) if "repo" in s else s["url"], os.path.join(work, name))
+    page = meta["links"]["page"]
+    fetch = lambda path, name: download(raw_url(s["repo"], path) if "repo" in s else s["url"], os.path.join(work, name), page)
 
     if t == "pptx":
         src = fetch(s.get("path", ""), "slides.pptx")
         return pdf_pages(pptx_to_pdf(src, work), work)
     if t == "archive":
-        arc = download(s["url"], os.path.join(work, "pkg" + os.path.splitext(urllib.parse.urlparse(s["url"]).path)[1]))
+        arc = download(s["url"], os.path.join(work, "pkg" + os.path.splitext(urllib.parse.urlparse(s["url"]).path)[1]), page)
         out = os.path.join(work, "x")
-        run(["unar", "-q", "-f", "-o", out, arc])
+        if shutil.which("unar"):
+            run(["unar", "-q", "-f", "-o", out, arc])
+        else:  # macOS 自带 bsdtar，能解 zip 和多数 rar
+            os.makedirs(out); run(["tar", "-xf", arc, "-C", out])
         f = pick_slides(out)
         return pdf_pages(f if f.endswith(".pdf") else pptx_to_pdf(f, work), work)
     if t == "pdf":
@@ -84,15 +134,29 @@ def collect_images(meta, work):
         main = os.path.join(repo_dir, s["path"])
         cwd = os.path.dirname(main)
         if t == "latex":
-            run(["latexmk", f"-{s.get('engine', 'xelatex')}", "-interaction=nonstopmode", "-f", os.path.basename(main)], cwd=cwd, timeout=900)
             pdf = os.path.splitext(main)[0] + ".pdf"
+            try:
+                run(["latexmk", f"-{s.get('engine', 'xelatex')}", "-interaction=nonstopmode", "-f", os.path.basename(main)], cwd=cwd, timeout=900)
+            except subprocess.CalledProcessError:
+                if not os.path.exists(pdf):
+                    raise
+                print("  latexmk 报错，但已生成 PDF，继续")
         elif t == "typst":
             pdf = os.path.join(work, "out.pdf")
             run(["typst", "compile", main, pdf])
         else:
+            # 网页幻灯片多半要用 fetch 加载分页，file:// 打不开，所以先起一个本地服务器
             pdf = os.path.join(work, "out.pdf")
-            run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--virtual-time-budget=8000",
-                 "--no-pdf-header-footer", f"--print-to-pdf={pdf}", "file://" + main])
+            chrome = shutil.which("google-chrome") or "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+            srv = subprocess.Popen([sys.executable, "-m", "http.server", "8765", "--bind", "127.0.0.1"], cwd=repo_dir,
+                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            try:
+                import time; time.sleep(1.5)
+                run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--virtual-time-budget=15000",
+                     "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
+                     "http://127.0.0.1:8765/" + urllib.parse.quote(s["path"])])
+            finally:
+                srv.terminate()
         return pdf_pages(pdf, work)
     raise ValueError(f"未知类型 {t}")
 

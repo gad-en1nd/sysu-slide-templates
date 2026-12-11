@@ -1,10 +1,11 @@
 id: bus-red-2023
-name: 管理学院 PPT 模板（红色系）
+name: 管理学院 PPT 模板（红色系·党建）
 unit: 中山大学管理学院
 unit_type: school
 official: official
 category:
 - general
+- party
 format: archive
 aspect: '4:3'
 colors:

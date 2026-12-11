@@ -6,7 +6,7 @@ official: official
 category:
 - institutional
 format: archive
-aspect: unknown
+aspect: '16:9'
 publisher: 医院官网
 get: direct
 links:
