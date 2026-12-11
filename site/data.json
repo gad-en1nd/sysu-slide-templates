@@ -1,10 +1,10 @@
 {
  "labels": {
   "official": {
-   "official": "🟢 官方",
-   "semi-official": "🟡 半官方",
-   "community": "🔵 社区",
-   "commercial": "⚪ 商业"
+   "official": "官方",
+   "semi-official": "半官方",
+   "community": "社区",
+   "commercial": "商业"
   },
   "category": {
    "general": "通用",
@@ -275,7 +275,7 @@
   },
   {
    "id": "fah-ethics-review",
-   "name": "12、伦理审查上会PPT模板",
+   "name": "伦理审查上会 PPT 模板",
    "unit": "中山大学附属第一医院",
    "unit_type": "hospital",
    "official": "official",
@@ -296,7 +296,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
-   "notes": "“临床观察相关文件”页面第 12 项，附件 105615.rar；业务用途模板，非视觉 VI 模板。",
+   "notes": "位于“临床观察相关文件”页面第 12 项（附件 105615.rar）。伦理审查上会用的业务模板。",
    "preview": {
     "cover": "templates/fah-ethics-review/preview/cover.webp",
     "thumb": "templates/fah-ethics-review/preview/thumb.webp",
@@ -499,7 +499,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "notes": "仅从搜索结果确认，可能与 GitHub 仓库重复",
+   "notes": "Overleaf 模板库收录，可能与 GitHub 上的某个仓库同源",
    "preview": {
     "cover": "templates/overleaf-sysu-beamer/preview/cover.webp",
     "thumb": "templates/overleaf-sysu-beamer/preview/thumb.webp",
@@ -743,7 +743,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
-   "notes": "业务用途模板（伦理审查汇报），非视觉 VI 模板；与上一套同页。",
+   "notes": "伦理审查汇报用的业务模板，与初审、复审模板在同一页面。",
    "preview": {
     "cover": "templates/sysucc-ethics-progress/preview/cover.webp",
     "thumb": "templates/sysucc-ethics-progress/preview/thumb.webp",
@@ -773,7 +773,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
-   "notes": "业务用途模板（伦理审查汇报），非视觉 VI 模板；页面日期 2021-12-07。",
+   "notes": "伦理审查汇报用的业务模板，页面发布于 2021-12-07。",
    "preview": {
     "cover": "templates/sysucc-ethics-review/preview/cover.webp",
     "thumb": "templates/sysucc-ethics-review/preview/thumb.webp",

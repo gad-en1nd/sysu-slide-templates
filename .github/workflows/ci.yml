@@ -13,7 +13,9 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - name: 校验元数据
         run: python scripts/validate.py
-      - name: README 是否与元数据一致
+      - name: 生成的页面是否与元数据一致
         run: |
           python scripts/build_index.py
-          git diff --exit-code README.md || (echo "README 与 meta.yaml 不一致：请运行 python scripts/build_index.py 后提交" && exit 1)
+          if [ -n "$(git status --porcelain -- README.md 'templates/*/README.md' site/data.json)" ]; then
+            git status --short; echo "README、记录页或 data.json 与 meta.yaml 不一致：请运行 python scripts/build_index.py 后提交"; exit 1
+          fi

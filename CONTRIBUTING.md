@@ -15,7 +15,7 @@
    pip install -r scripts/requirements.txt
    cd scripts && python validate.py && python build_index.py
    ```
-4. 提交 `meta.yaml` 和更新后的 `README.md`。
+4. 提交 `meta.yaml` 和脚本生成的 `README.md`、`templates/<编号>/README.md`、`site/data.json`。
 
 ### 预览图
 

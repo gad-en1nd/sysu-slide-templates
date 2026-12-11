@@ -16,7 +16,7 @@ redistributable: false
 added: '2026-12-11'
 status: active
 verified: Claude 2026-12-11
-notes: 仅从搜索结果确认，可能与 GitHub 仓库重复
+notes: Overleaf 模板库收录，可能与 GitHub 上的某个仓库同源
 preview_source:
   type: pdf
   url: https://www.overleaf.com/latex/templates/sysu-beamer-template/mjfndzzfcfhn.pdf
