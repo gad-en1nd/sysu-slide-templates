@@ -1,16 +1,17 @@
 id: sysu-newterm-2025
-name: 2025 年中大新学期 PPT 模板（红 / 绿 / 蓝 / 逸仙魔法学院）
+name: 2025 年中大新学期 PPT 模板（绿 / 红 / 逸仙魔法学院）
 unit: 中山大学党委宣传部
 unit_type: university
 official: official
 category:
 - general
 format: pptx
-aspect: unknown
+aspect: '16:9'
 colors:
-- 中大红
 - 中大绿
-- 蓝
+- 中大红
+- 深蓝
+- 米黄
 publisher: 微信公众号（中山大学，经腾讯新闻转载）
 get: follow-to-get
 get_note: 关注“中山大学”公众号，发送“中山大学2025年ppt模版”
@@ -21,5 +22,5 @@ redistributable: false
 published: 2025-03
 added: '2026-12-11'
 status: active
-verified: WorkBuddy 2026-12-11
-notes: 正文标注来源：中山大学党委宣传部。关注“中山大学”微信公众号发送“中山大学2025年ppt模版”获取网盘链接。含逸仙魔法学院猫头鹰特别款。中山大学官方微博同步宣传：https://weibo.com/1892723783/Pjii48TxX
+verified: Claude 2026-12-12
+notes: 四套：绿色 23 页、红色 21 页，逸仙魔法学院款有深蓝 20 页、米黄 22 页两种。来源为中山大学党委宣传部，关注“中山大学”公众号发送“中山大学2025年ppt模版”获取网盘链接；团委合集中也收有这一组。官方微博同步宣传：https://weibo.com/1892723783/Pjii48TxX

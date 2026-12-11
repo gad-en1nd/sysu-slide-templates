@@ -6,7 +6,7 @@ official: semi-official
 category:
 - general
 format: pptx
-aspect: unknown
+aspect: '16:9'
 publisher: 微信公众号（中山大学团委）
 get: follow-to-get
 get_note: 关注“中山大学团委”公众号，发送“PPT”
@@ -17,5 +17,5 @@ redistributable: false
 published: 2025-08
 added: '2026-12-11'
 status: active
-verified: WorkBuddy 2026-12-11
-notes: 整理往年“中山大学”公众号发布的模板：康乐剪影、百年中大时代坐标、逸仙魔法学院
+verified: Claude 2026-12-12
+notes: 合集分三组：2023 幻灯片模板（橙、红、绿、蓝、黑，见 sysu-2023）、2024 校庆幻灯片模板（绿、红，各有中英文版，中文版即 sysu-centennial-green / sysu-centennial-red）、2025 幻灯片模板（见 sysu-newterm-2025）。

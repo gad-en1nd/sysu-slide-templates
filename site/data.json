@@ -655,6 +655,44 @@
    }
   },
   {
+   "id": "sysu-2023",
+   "name": "中山大学幻灯片模板 2023（橙 / 红 / 绿 / 蓝 / 黑）",
+   "unit": "中山大学党委宣传部",
+   "unit_type": "university",
+   "official": "official",
+   "category": [
+    "general"
+   ],
+   "format": "pptx",
+   "aspect": "16:9",
+   "colors": [
+    "橙",
+    "中大红",
+    "中大绿",
+    "蓝",
+    "黑"
+   ],
+   "publisher": "中山大学党委宣传部（经“中山大学团委”公众号合集发放）",
+   "get": "follow-to-get",
+   "get_note": "关注“中山大学团委”公众号，发送“PPT”，在合集的“中山大学2023幻灯片模板”文件夹中",
+   "links": {
+    "page": "https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1"
+   },
+   "license": "unknown",
+   "license_note": "文件属性标注“中山大学党委宣传部©”",
+   "redistributable": false,
+   "published": "2023-04",
+   "added": "2026-12-12",
+   "status": "active",
+   "verified": "Claude 2026-12-12",
+   "notes": "五种配色，每套 21–35 页，16:9。文件属性中的作者为陈柏辰、何佳蕴。",
+   "preview": {
+    "cover": "templates/sysu-2023/preview/cover.webp",
+    "thumb": "templates/sysu-2023/preview/thumb.webp",
+    "pages": "templates/sysu-2023/preview/pages.webp"
+   }
+  },
+  {
    "id": "sysu-centennial-green",
    "name": "百年校庆主题 PPT 模板（绿色）",
    "unit": "中山大学",
@@ -681,6 +719,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
+   "notes": "另有英文版，收在“中山大学团委”公众号的模板合集里（见 sysu-league-collection-2025）。",
    "preview": {
     "cover": "templates/sysu-centennial-green/preview/cover.webp",
     "thumb": "templates/sysu-centennial-green/preview/thumb.webp",
@@ -714,10 +753,114 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
+   "notes": "另有英文版，收在“中山大学团委”公众号的模板合集里（见 sysu-league-collection-2025）。",
    "preview": {
     "cover": "templates/sysu-centennial-red/preview/cover.webp",
     "thumb": "templates/sysu-centennial-red/preview/thumb.webp",
     "pages": "templates/sysu-centennial-red/preview/pages.webp"
+   }
+  },
+  {
+   "id": "sysu-league-collection-2025",
+   "name": "中山大学官方 PPT 模板合集（团委整理）",
+   "unit": "共青团中山大学委员会",
+   "unit_type": "organization",
+   "official": "semi-official",
+   "category": [
+    "general"
+   ],
+   "format": "pptx",
+   "aspect": "16:9",
+   "publisher": "微信公众号（中山大学团委）",
+   "get": "follow-to-get",
+   "get_note": "关注“中山大学团委”公众号，发送“PPT”",
+   "links": {
+    "page": "https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1"
+   },
+   "license": "unknown",
+   "redistributable": false,
+   "published": "2025-08",
+   "added": "2026-12-11",
+   "status": "active",
+   "verified": "Claude 2026-12-12",
+   "notes": "合集分三组：2023 幻灯片模板（橙、红、绿、蓝、黑，见 sysu-2023）、2024 校庆幻灯片模板（绿、红，各有中英文版，中文版即 sysu-centennial-green / sysu-centennial-red）、2025 幻灯片模板（见 sysu-newterm-2025）。",
+   "preview": {
+    "cover": "templates/sysu-league-collection-2025/preview/cover.webp",
+    "thumb": "templates/sysu-league-collection-2025/preview/thumb.webp",
+    "pages": "templates/sysu-league-collection-2025/preview/pages.webp"
+   }
+  },
+  {
+   "id": "sysu-newterm-2025",
+   "name": "2025 年中大新学期 PPT 模板（绿 / 红 / 逸仙魔法学院）",
+   "unit": "中山大学党委宣传部",
+   "unit_type": "university",
+   "official": "official",
+   "category": [
+    "general"
+   ],
+   "format": "pptx",
+   "aspect": "16:9",
+   "colors": [
+    "中大绿",
+    "中大红",
+    "深蓝",
+    "米黄"
+   ],
+   "publisher": "微信公众号（中山大学，经腾讯新闻转载）",
+   "get": "follow-to-get",
+   "get_note": "关注“中山大学”公众号，发送“中山大学2025年ppt模版”",
+   "links": {
+    "page": "https://news.qq.com/rain/a/LNK2025030400174200"
+   },
+   "license": "unknown",
+   "redistributable": false,
+   "published": "2025-03",
+   "added": "2026-12-11",
+   "status": "active",
+   "verified": "Claude 2026-12-12",
+   "notes": "四套：绿色 23 页、红色 21 页，逸仙魔法学院款有深蓝 20 页、米黄 22 页两种。来源为中山大学党委宣传部，关注“中山大学”公众号发送“中山大学2025年ppt模版”获取网盘链接；团委合集中也收有这一组。官方微博同步宣传：https://weibo.com/1892723783/Pjii48TxX",
+   "preview": {
+    "cover": "templates/sysu-newterm-2025/preview/cover.webp",
+    "thumb": "templates/sysu-newterm-2025/preview/thumb.webp",
+    "pages": "templates/sysu-newterm-2025/preview/pages.webp"
+   }
+  },
+  {
+   "id": "sysu-newterm-2026",
+   "name": "2026 年中大专属 PPT 模板（绿 / 蓝 / 红）",
+   "unit": "中山大学党委宣传部",
+   "unit_type": "university",
+   "official": "official",
+   "category": [
+    "general",
+    "academic-report",
+    "party"
+   ],
+   "format": "pptx",
+   "aspect": "16:9",
+   "colors": [
+    "中大绿",
+    "蓝",
+    "红"
+   ],
+   "publisher": "微信公众号（中大晓萱）",
+   "get": "follow-to-get",
+   "get_note": "关注“中山大学”或“中大晓萱”公众号，后台回复“2026PPT”",
+   "links": {
+    "page": "https://mp.weixin.qq.com/s?__biz=MzkzNDk0Mjc1Ng==&mid=2247488589&idx=1&sn=6b105513bd8922b0e278b286eb8122ab&chksm=c39983f0c0a90b8bd18e67351c8c26f4d416c34f37ceb9b046c76f4ac86f0db73c28641328d8"
+   },
+   "license": "unknown",
+   "redistributable": false,
+   "published": "2026-03",
+   "added": "2026-12-11",
+   "status": "active",
+   "verified": "Claude 2026-12-12",
+   "notes": "三套配色：绿色 28 页、蓝色 25 页、红色 24 页，文件版本 v1.1–v1.3（2026-01-14）。蓝色偏科研汇报，红色偏党建。公众号“中大晓萱”2026-03-12 发布，来源为中山大学党委宣传部。羊城晚报转载：https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54004308.html",
+   "preview": {
+    "cover": "templates/sysu-newterm-2026/preview/cover.webp",
+    "thumb": "templates/sysu-newterm-2026/preview/thumb.webp",
+    "pages": "templates/sysu-newterm-2026/preview/pages.webp"
    }
   },
   {

@@ -16,6 +16,7 @@
 | 收录 | 2026-12-11 |
 | 核实 | 2026-12-11 |
 | 链接 | [来源](https://sysu100.sysu.edu.cn/info/1301/8571.htm) · [下载](https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395) |
+| 备注 | 另有英文版，收在“中山大学团委”公众号的模板合集里（见 sysu-league-collection-2025）。 |
 
 ## 预览
 

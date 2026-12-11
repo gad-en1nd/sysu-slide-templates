@@ -8,7 +8,7 @@ category:
 - academic-report
 - party
 format: pptx
-aspect: unknown
+aspect: '16:9'
 colors:
 - 中大绿
 - 蓝
@@ -23,5 +23,5 @@ redistributable: false
 published: 2026-03
 added: '2026-12-11'
 status: active
-verified: WorkBuddy 2026-12-11
-notes: 公众号“中大晓萱”2026-03-12 发布，来源为中山大学党委宣传部。关注“中山大学”或“中大晓萱”公众号后台留言“2026PPT”获取。教学/汇报/展示通用，蓝色面向科研汇报，红色面向党建。羊城晚报转载：https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54004308.html
+verified: Claude 2026-12-12
+notes: 三套配色：绿色 28 页、蓝色 25 页、红色 24 页，文件版本 v1.1–v1.3（2026-01-14）。蓝色偏科研汇报，红色偏党建。公众号“中大晓萱”2026-03-12 发布，来源为中山大学党委宣传部。羊城晚报转载：https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54004308.html

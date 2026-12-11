@@ -1,0 +1,28 @@
+id: sysu-2023
+name: 中山大学幻灯片模板 2023（橙 / 红 / 绿 / 蓝 / 黑）
+unit: 中山大学党委宣传部
+unit_type: university
+official: official
+category:
+- general
+format: pptx
+aspect: '16:9'
+colors:
+- 橙
+- 中大红
+- 中大绿
+- 蓝
+- 黑
+publisher: 中山大学党委宣传部（经“中山大学团委”公众号合集发放）
+get: follow-to-get
+get_note: 关注“中山大学团委”公众号，发送“PPT”，在合集的“中山大学2023幻灯片模板”文件夹中
+links:
+  page: https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1
+license: unknown
+license_note: 文件属性标注“中山大学党委宣传部©”
+redistributable: false
+published: 2023-04
+added: '2026-12-12'
+status: active
+verified: Claude 2026-12-12
+notes: 五种配色，每套 21–35 页，16:9。文件属性中的作者为陈柏辰、何佳蕴。

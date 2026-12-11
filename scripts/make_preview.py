@@ -56,15 +56,20 @@ def pptx_to_pdf(src, work):
         import uuid
         uniq = os.path.join(work, f"pv-{uuid.uuid4().hex[:8]}.pptx")
         shutil.copy(src, uniq)
-        script = f'''tell application "Microsoft PowerPoint"
+        out = uniq[:-5] + ".pdf"  # 输出用 ASCII 文件名
+        # 大文件（100 MB 以上）导出会超过 AppleEvent 默认的 2 分钟，放宽到 15 分钟
+        script = f'''with timeout of 900 seconds
+tell application "Microsoft PowerPoint"
   close every presentation saving no
   open POSIX file "{uniq}"
   delay 3
   set p to presentation 1
   save p in POSIX file "{os.path.abspath(out)}" as save as PDF
   close p saving no
-end tell'''
-        run(["osascript", "-e", script], timeout=600)
+end tell
+end timeout'''
+        run(["osascript", "-e", script], timeout=1000)
+        os.remove(uniq)
     else:
         raise RuntimeError("没有 soffice，也没有 PowerPoint，无法转换 pptx")
     return out

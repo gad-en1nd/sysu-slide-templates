@@ -2,7 +2,7 @@
 
 中山大学及所属学院、附属医院的演示文稿模板索引，收录 PPT、Beamer、Typst 等格式，覆盖答辩、开题、学术汇报、课程与校庆等用途。
 
-![模板 30](https://img.shields.io/badge/%E6%A8%A1%E6%9D%BF-30-005826?style=flat-square) ![单位 5](https://img.shields.io/badge/%E5%8D%95%E4%BD%8D-5-005826?style=flat-square) ![官方 10](https://img.shields.io/badge/%E5%AE%98%E6%96%B9-10-005826?style=flat-square) ![更新 2026-12-11](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--11-555555?style=flat-square) ![元数据 CC0](https://img.shields.io/badge/%E5%85%83%E6%95%B0%E6%8D%AE-CC0-555555?style=flat-square)
+![模板 34](https://img.shields.io/badge/%E6%A8%A1%E6%9D%BF-34-005826?style=flat-square) ![单位 7](https://img.shields.io/badge/%E5%8D%95%E4%BD%8D-7-005826?style=flat-square) ![官方 13](https://img.shields.io/badge/%E5%AE%98%E6%96%B9-13-005826?style=flat-square) ![更新 2026-12-12](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--12-555555?style=flat-square) ![元数据 CC0](https://img.shields.io/badge/%E5%85%83%E6%95%B0%E6%8D%AE-CC0-555555?style=flat-square)
 
 [图库检索](https://gad-en1nd.github.io/sysu-slide-templates/) · [提交模板](https://github.com/gad-en1nd/sysu-slide-templates/issues/new?template=submit-template.yml) · [字段说明](#字段说明) · [数据](#数据) · [贡献指南](CONTRIBUTING.md)
 
@@ -10,10 +10,10 @@
 
 | 维度 | 分布 |
 |---|---|
-| 单位 | [全校](#全校) 18 · [学院](#学院) 9 · [附属医院](#附属医院) 3 |
-| 来源 | 官方 10 · 社区 20 |
-| 用途 | 通用 23 · 学术汇报 7 · 业务 3 · 答辩 2 · 校庆 2 · 党建 1 · 课程 1 |
-| 格式 | Beamer 17 · PPTX 6 · 压缩包 5 · Typst 1 · HTML 1 |
+| 单位 | [全校](#全校) 22 · [学院](#学院) 9 · [附属医院](#附属医院) 3 |
+| 来源 | 官方 13 · 半官方 1 · 社区 20 |
+| 用途 | 通用 27 · 学术汇报 8 · 业务 3 · 党建 2 · 答辩 2 · 校庆 2 · 课程 1 |
+| 格式 | Beamer 17 · PPTX 10 · 压缩包 5 · Typst 1 · HTML 1 |
 
 ## 索引
 
@@ -21,12 +21,16 @@
 
 ### 全校
 
-共 18 条
+共 22 条
 
 | 预览 | 名称 · 单位 · 编号 | 来源 | 用途 | 格式 |
 |:---:|---|:---:|:---:|:---:|
+| [<img src="templates/sysu-2023/preview/thumb.webp" width="128">](templates/sysu-2023/) | [中山大学幻灯片模板 2023（橙 / 红 / 绿 / 蓝 / 黑）](templates/sysu-2023/)<br><sub>中山大学党委宣传部 · <code>sysu-2023</code></sub> | 官方 | 通用 | PPTX |
 | [<img src="templates/sysu-centennial-green/preview/thumb.webp" width="128">](templates/sysu-centennial-green/) | [百年校庆主题 PPT 模板（绿色）](templates/sysu-centennial-green/)<br><sub>中山大学 · <code>sysu-centennial-green</code></sub> | 官方 | 校庆<br>通用 | PPTX |
 | [<img src="templates/sysu-centennial-red/preview/thumb.webp" width="128">](templates/sysu-centennial-red/) | [百年校庆主题 PPT 模板（红色）](templates/sysu-centennial-red/)<br><sub>中山大学 · <code>sysu-centennial-red</code></sub> | 官方 | 校庆<br>通用 | PPTX |
+| [<img src="templates/sysu-newterm-2025/preview/thumb.webp" width="128">](templates/sysu-newterm-2025/) | [2025 年中大新学期 PPT 模板（绿 / 红 / 逸仙魔法学院）](templates/sysu-newterm-2025/)<br><sub>中山大学党委宣传部 · <code>sysu-newterm-2025</code></sub> | 官方 | 通用 | PPTX |
+| [<img src="templates/sysu-newterm-2026/preview/thumb.webp" width="128">](templates/sysu-newterm-2026/) | [2026 年中大专属 PPT 模板（绿 / 蓝 / 红）](templates/sysu-newterm-2026/)<br><sub>中山大学党委宣传部 · <code>sysu-newterm-2026</code></sub> | 官方 | 通用<br>学术汇报<br>党建 | PPTX |
+| [<img src="templates/sysu-league-collection-2025/preview/thumb.webp" width="128">](templates/sysu-league-collection-2025/) | [中山大学官方 PPT 模板合集（团委整理）](templates/sysu-league-collection-2025/)<br><sub>共青团中山大学委员会 · <code>sysu-league-collection-2025</code></sub> | 半官方 | 通用 | PPTX |
 | [<img src="templates/sysuexam-pptx/preview/thumb.webp" width="128">](templates/sysuexam-pptx/) | [sysuexam/SYSU-PPT](templates/sysuexam-pptx/) ★79<br><sub>中山大学 · <code>sysuexam-pptx</code></sub> | 社区 | 通用 | PPTX |
 | [<img src="templates/yxnchen-beamer/preview/thumb.webp" width="128">](templates/yxnchen-beamer/) | [yxnchen/sysu-beamer-template](templates/yxnchen-beamer/) ★66<br><sub>中山大学 · <code>yxnchen-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
 | [<img src="templates/lovelyxpp-pre-defense/preview/thumb.webp" width="128">](templates/lovelyxpp-pre-defense/) | [Lovely-XPP/SYSU-PRE](templates/lovelyxpp-pre-defense/) ★57<br><sub>中山大学 · <code>lovelyxpp-pre-defense</code></sub> | 社区 | 答辩 | Beamer |
@@ -87,7 +91,7 @@
 ## 收录规则
 
 - 收录中山大学及所属单位的演示模板，不收录其他院校、独立学院的模板。
-- 每条记录须附预览图，暂无预览图的不进入索引。目前有 11 条待补预览。
+- 每条记录须附预览图，暂无预览图的不进入索引。目前有 8 条待补预览。
 - 许可证允许再分发的才转存模板文件，其余只记录来源链接。
 - 不收录付费模板。
 
