@@ -1,0 +1,24 @@
+id: lovelyxpp-pre-defense
+name: Lovely-XPP/SYSU-PRE
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- defense
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/Lovely-XPP/SYSU-PRE
+license: unknown
+redistributable: false
+stars: 57
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 毕业答辩
+preview_source:
+  type: pdf
+  repo: Lovely-XPP/SYSU-PRE
+  path: pre.pdf

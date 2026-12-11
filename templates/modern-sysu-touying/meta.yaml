@@ -1,0 +1,26 @@
+id: modern-sysu-touying
+name: sysu/modern-sysu-touying
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: typst
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/sysu/modern-sysu-touying
+license: MIT
+license_note: MIT
+redistributable: true
+stars: 1
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: Touying
+preview_source:
+  type: images
+  repo: sysu/modern-sysu-touying
+  paths:
+  - thumbnail.png

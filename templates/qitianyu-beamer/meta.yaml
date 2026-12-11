@@ -1,0 +1,23 @@
+id: qitianyu-beamer
+name: QiTianyu-0403/Beamer-Temlate-for-SYSU
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/QiTianyu-0403/Beamer-Temlate-for-SYSU
+license: unknown
+redistributable: false
+stars: 8
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pdf
+  repo: QiTianyu-0403/Beamer-Temlate-for-SYSU
+  path: main.pdf

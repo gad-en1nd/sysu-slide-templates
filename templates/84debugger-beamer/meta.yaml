@@ -1,0 +1,24 @@
+id: 84debugger-beamer
+name: 84Debugger/SYSU-Beamer
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/84Debugger/SYSU-Beamer
+license: unknown
+redistributable: false
+stars: 1
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: images
+  repo: 84Debugger/SYSU-Beamer
+  paths:
+  - pic/pdfview.png

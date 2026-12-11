@@ -1,0 +1,25 @@
+id: spa-destiny-beamer
+name: Destiny200424/Beamer_sysu_spa_models
+unit: 中山大学物理与天文学院
+unit_type: school
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/Destiny200424/Beamer_sysu_spa_models
+license: unknown
+redistributable: false
+stars: 12
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 多款样式
+preview_source:
+  type: pdf
+  repo: Destiny200424/Beamer_sysu_spa_models
+  path: SPA_beamer/Beamer_SYSU_SPA_entire_model/main.pdf

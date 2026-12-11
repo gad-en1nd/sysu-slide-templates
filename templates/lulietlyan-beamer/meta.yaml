@@ -1,0 +1,25 @@
+id: lulietlyan-beamer
+name: LulietLyan/SYSU-Beamer
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/LulietLyan/SYSU-Beamer
+license: MIT
+license_note: MIT
+redistributable: true
+stars: 7
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pdf
+  repo: LulietLyan/SYSU-Beamer
+  path: Template-1/SYSU-Beamer.pdf

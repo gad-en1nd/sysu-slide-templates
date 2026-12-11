@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中山大学演示模板库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>中山大学演示模板库</h1>
+    <p class="sub">学校、学院、附属医院的 PPT / Beamer / Typst 模板索引。模板版权归原作者或原单位所有，本站只做检索展示。</p>
+    <nav>
+      <a href="https://github.com/gad-en1nd/sysu-slide-templates">GitHub 仓库</a>
+      <a href="https://github.com/gad-en1nd/sysu-slide-templates/issues/new?template=submit-template.yml">提交新模板</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="filters" aria-label="筛选">
+    <input id="q" type="search" placeholder="搜索名称、单位、颜色…" aria-label="搜索">
+    <div class="row"><span class="label">单位</span><div id="f-group" class="chips"></div></div>
+    <div class="row"><span class="label">来源</span><div id="f-official" class="chips"></div></div>
+    <div class="row"><span class="label">用途</span><div id="f-category" class="chips"></div></div>
+    <div class="row"><span class="label">格式</span><div id="f-format" class="chips"></div></div>
+    <p id="count" class="count"></p>
+  </section>
+  <section id="grid" class="grid" aria-live="polite"></section>
+</main>
+<dialog id="detail">
+  <button class="close" aria-label="关闭">×</button>
+  <div id="detail-body"></div>
+</dialog>
+<footer class="wrap">
+  权利人如不希望被收录，请在 <a href="https://github.com/gad-en1nd/sysu-slide-templates/issues/new">GitHub 开 issue</a>，我们会尽快下架。
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

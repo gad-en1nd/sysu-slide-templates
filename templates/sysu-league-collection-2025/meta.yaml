@@ -1,0 +1,21 @@
+id: sysu-league-collection-2025
+name: 中山大学官方 PPT 模板合集（团委整理）
+unit: 共青团中山大学委员会
+unit_type: organization
+official: semi-official
+category:
+- general
+format: pptx
+aspect: unknown
+publisher: 微信公众号（中山大学团委）
+get: follow-to-get
+get_note: 关注“中山大学团委”公众号，发送“PPT”
+links:
+  page: https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1
+license: unknown
+redistributable: false
+published: 2025-08
+added: '2026-12-11'
+status: active
+verified: WorkBuddy 2026-12-11
+notes: 整理往年“中山大学”公众号发布的模板：康乐剪影、百年中大时代坐标、逸仙魔法学院

@@ -1,0 +1,23 @@
+name: 链接巡检
+on:
+  schedule: [{ cron: "0 2 * * 1" }] # 每周一 10:00（北京时间）
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r scripts/requirements.txt
+      - name: 检查
+        id: c
+        run: cd scripts && python linkcheck.py > ../linkcheck.md; echo "broken=$(grep -c '^- ' ../linkcheck.md || true)" >> "$GITHUB_OUTPUT"
+      - name: 有失效链接就开 issue
+        if: steps.c.outputs.broken != '0'
+        run: gh issue create --title "链接巡检：发现 ${{ steps.c.outputs.broken }} 个疑似失效链接" --body-file linkcheck.md --label link-check
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,21 @@
+id: csdn-final-defense
+name: 中大毕业终期答辩模板-内容多且包含应用-包含母版和主题色.pptx
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- defense
+format: pptx
+aspect: unknown
+publisher: CSDN社区
+get: paid
+links:
+  page: https://bbs.csdn.net/topics/618794177
+license: unknown
+license_note: 原创设计，未经同意，请勿转载、商用等，侵权必究
+redistributable: false
+published: 2024-05
+added: '2026-12-11'
+status: active
+verified: WorkBuddy 2026-12-11
+notes: 作者原创，绿色主题，含母版与主题色；另有配套博客 https://blog.csdn.net/qq_41895003/article/details/136987790 。CSDN 下载需积分/会员。

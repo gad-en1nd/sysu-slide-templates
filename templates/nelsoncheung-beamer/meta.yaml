@@ -1,0 +1,25 @@
+id: nelsoncheung-beamer
+name: Nelson-Cheung/SYSU-beamer-template
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/Nelson-Cheung/SYSU-beamer-template
+license: custom
+license_note: 自定义
+redistributable: false
+stars: 54
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pdf
+  repo: Nelson-Cheung/SYSU-beamer-template
+  path: document.pdf

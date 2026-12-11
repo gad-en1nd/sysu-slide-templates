@@ -1,0 +1,46 @@
+name: 生成预览图
+# main 上有模板缺预览图时自动生成并提交；也可以手动指定模板 id 重新生成。
+on:
+  push:
+    branches: [main]
+    paths: ["templates/**/meta.yaml"]
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "要重新生成的模板 id，空格分隔；留空则只补缺失的"
+        required: false
+permissions:
+  contents: write
+  actions: write # 用 GITHUB_TOKEN 推送不会触发其他工作流，所以显式触发图库发布
+concurrency: { group: previews, cancel-in-progress: false }
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 安装渲染工具
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            libreoffice-impress poppler-utils unar fonts-noto-cjk fonts-wqy-microhei \
+            texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-extra latexmk
+          pip install -r scripts/requirements.txt
+      - name: 生成
+        run: |
+          cd scripts
+          if [ -n "${{ inputs.ids }}" ]; then python make_preview.py ${{ inputs.ids }}; else python make_preview.py --missing; fi
+          python build_index.py
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add templates README.md site/data.json
+          git diff --cached --quiet && echo "没有变化" && exit 0
+          git commit -m "chore: 生成预览图并更新索引"
+          git push
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

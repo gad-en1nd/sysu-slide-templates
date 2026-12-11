@@ -1,0 +1,25 @@
+id: kaito-beamer-course
+name: kaito387/SYSU-Beamer-Theme
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- course
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/kaito387/SYSU-Beamer-Theme
+license: unknown
+redistributable: false
+stars: 0
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 改自 THU-Beamer
+preview_source:
+  type: latex
+  repo: kaito387/SYSU-Beamer-Theme
+  path: main.tex
+  engine: xelatex

@@ -1,0 +1,27 @@
+id: sysuexam-pptx
+name: sysuexam/SYSU-PPT
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: pptx
+aspect: unknown
+colors:
+- 中大绿
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/sysuexam/SYSU-PPT
+license: MIT
+license_note: MIT
+redistributable: true
+stars: 79
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 中英文各一份，母版制作
+preview_source:
+  type: pptx
+  repo: sysuexam/SYSU-PPT
+  path: 中山大学PPT模板.pptx

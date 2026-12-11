@@ -1,0 +1,26 @@
+id: verywhite-html-defense
+name: Very-White/sysu_ppt_template
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- defense
+format: html
+aspect: unknown
+colors:
+- 中大绿
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/Very-White/sysu_ppt_template
+license: unknown
+redistributable: false
+stars: 14
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: HTML 幻灯片，可导出 PPTX
+preview_source:
+  type: html
+  repo: Very-White/sysu_ppt_template
+  path: index.html

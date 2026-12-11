@@ -1,0 +1,25 @@
+id: predatorq-beamer
+name: predatorq/sysu-beamer-theme
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/predatorq/sysu-beamer-theme
+license: unknown
+redistributable: false
+stars: 0
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 改自 Tuna 模板
+preview_source:
+  type: latex
+  repo: predatorq/sysu-beamer-theme
+  path: slide.tex
+  engine: xelatex

@@ -1,0 +1,55 @@
+name: 提交新模板
+description: 推荐一个中山大学相关的演示模板，维护者核实后收录
+title: "[新模板] "
+labels: ["new-template"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！只需填写能找到这个模板的信息，维护者会核实、补全元数据并生成预览图。
+        请不要上传无授权的模板文件本体。
+  - type: input
+    id: name
+    attributes: { label: 模板名称, placeholder: "如：岭南学院 2025 学术汇报模板" }
+    validations: { required: true }
+  - type: input
+    id: page
+    attributes: { label: 来源链接, description: "官网下载页、公众号文章、GitHub 仓库等" }
+    validations: { required: true }
+  - type: input
+    id: unit
+    attributes: { label: 所属单位, placeholder: "中山大学 / ××学院 / 附属××医院" }
+    validations: { required: true }
+  - type: dropdown
+    id: official
+    attributes:
+      label: 来源类型
+      options: ["官方（官网、官方公众号）", "半官方（校内组织整理，或作者声明非官方）", "社区（个人、开源）", "商业模板站（免费）", "不确定"]
+    validations: { required: true }
+  - type: checkboxes
+    id: category
+    attributes:
+      label: 用途
+      options:
+        - label: 通用
+        - label: 毕业答辩
+        - label: 开题
+        - label: 学术汇报 / 组会
+        - label: 课程展示
+        - label: 党建
+        - label: 校庆 / 院庆
+        - label: 业务（如伦理审查）
+  - type: dropdown
+    id: format
+    attributes:
+      label: 格式
+      options: [PPTX, Keynote, Beamer, Typst, HTML, 压缩包, 不确定]
+  - type: input
+    id: get
+    attributes: { label: 获取方式, placeholder: "直接下载 / 公众号回复“××” / 网盘 / Overleaf……" }
+  - type: input
+    id: license
+    attributes: { label: 许可或使用条款, placeholder: "MIT、CC BY 4.0、仅供学习交流、未声明……" }
+  - type: textarea
+    id: notes
+    attributes: { label: 补充说明, description: "可以直接粘贴截图，作为预览图来源" }

@@ -1,0 +1,25 @@
+id: bus-bluegreen-2020
+name: 管理学院 PPT 模板（蓝绿系）
+unit: 中山大学管理学院
+unit_type: school
+official: official
+category:
+- general
+format: pptx
+aspect: unknown
+colors:
+- 蓝绿
+publisher: 学院官网
+get: direct
+links:
+  page: https://bus.sysu.edu.cn/Download/qt
+  download: https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx
+license: unknown
+redistributable: false
+published: 2020-11
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pptx
+  url: https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx

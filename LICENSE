@@ -1,0 +1,30 @@
+本仓库内容分三部分授权：
+
+1. 代码（scripts/、site/、.github/）：MIT License，全文见下。
+2. 元数据（templates/*/meta.yaml、schema/）：CC0 1.0，放弃一切权利，可自由使用。
+3. 预览图（templates/*/preview/）及 templates/*/files/ 中的模板文件：版权归原作者或原单位所有。
+   预览图仅用于检索展示；模板文件按各自的原许可证使用。权利人可以开 issue 要求下架。
+
+---
+
+MIT License
+
+Copyright (c) 2026 sysu-slide-templates contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

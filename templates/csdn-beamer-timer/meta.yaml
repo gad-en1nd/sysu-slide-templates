@@ -1,0 +1,21 @@
+id: csdn-beamer-timer
+name: 中山大学专属带排练计时功能的LaTeX PPT模板
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- academic-report
+format: beamer
+aspect: unknown
+publisher: CSDN
+get: paid
+links:
+  page: https://m.blog.csdn.net/weixin_36073714/article/details/148909388
+license: unknown
+license_note: 文章 CC 4.0 BY-SA；模板资源在 CSDN 下载页，需积分/会员
+redistributable: false
+published: 2025-11
+added: '2026-12-11'
+status: active
+verified: WorkBuddy 2026-12-11
+notes: 核心文件 beamerthemeSYSU.sty + main.tex，含排练计时功能；文章正文为 AI 风格长文，资源为 CSDN 付费下载。

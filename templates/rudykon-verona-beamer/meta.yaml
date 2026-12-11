@@ -1,0 +1,25 @@
+id: rudykon-verona-beamer
+name: rudykon/SYSU-PPT
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/rudykon/SYSU-PPT
+license: unknown
+redistributable: false
+stars: 2
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: Verona 主题，中英文，页脚章节时间轴
+preview_source:
+  type: pdf
+  repo: rudykon/SYSU-PPT
+  path: main-zh.pdf

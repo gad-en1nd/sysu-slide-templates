@@ -1,0 +1,22 @@
+id: overleaf-spa-simple
+name: Beamer SYSU SPA Simple Model
+unit: 中山大学物理与天文学院
+unit_type: school
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: Overleaf
+get: online
+links:
+  page: https://www.overleaf.com/latex/templates/beamer-sysu-spa-simple-model/jdfzvbxxsdcs
+license: unknown
+redistributable: false
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: 与 Destiny200424/Beamer_sysu_spa_models 的 simple 版同源
+preview_source:
+  type: pdf
+  url: https://www.overleaf.com/latex/templates/beamer-sysu-spa-simple-model/jdfzvbxxsdcs.pdf

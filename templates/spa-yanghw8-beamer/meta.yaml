@@ -1,0 +1,29 @@
+id: spa-yanghw8-beamer
+name: yanghw8/sysubeamer-unofficial
+unit: 中山大学物理与天文学院
+unit_type: school
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/yanghw8/sysubeamer-unofficial
+license: CC-BY-4.0
+license_note: README 声明 CC BY 4.0，仓库未附 LICENSE 文件
+redistributable: false
+stars: 11
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: README 声明 CC BY 4.0
+preview_source:
+  type: pdf
+  repo: yanghw8/sysubeamer-unofficial
+  paths:
+  - figure/tpage1.pdf
+  - figure/tpage2.pdf
+  - figure/tpage3.pdf

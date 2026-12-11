@@ -1,0 +1,28 @@
+id: yxnchen-beamer
+name: yxnchen/sysu-beamer-template
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+- academic-report
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/yxnchen/sysu-beamer-template
+  mirrors:
+  - https://gitee.com/threshholden/sysu-beamer-template
+  - https://gitee.com/xiehui1573/sysu-beamer-template
+license: CC0-1.0
+license_note: CC0-1.0
+redistributable: true
+stars: 66
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pdf
+  repo: yxnchen/sysu-beamer-template
+  path: main.pdf

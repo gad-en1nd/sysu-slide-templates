@@ -1,0 +1,23 @@
+id: overleaf-sysu-beamer-unofficial
+name: SYSU Beamer Unofficial Template
+unit: 中山大学物理与天文学院
+unit_type: school
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: Overleaf
+get: online
+links:
+  page: https://www.overleaf.com/latex/templates/sysu-beamer-unofficial-template/zqbdzvrgkwvw
+license: CC-BY-4.0
+license_note: CC BY 4.0
+redistributable: false
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+notes: Overleaf 在线模板，与 yanghw8/sysubeamer-unofficial 同源
+preview_source:
+  type: pdf
+  url: https://www.overleaf.com/latex/templates/sysu-beamer-unofficial-template/zqbdzvrgkwvw.pdf

@@ -1,0 +1,25 @@
+id: bus-red-2023
+name: 管理学院 PPT 模板（红色系）
+unit: 中山大学管理学院
+unit_type: school
+official: official
+category:
+- general
+format: archive
+aspect: unknown
+colors:
+- 红
+publisher: 学院官网
+get: direct
+links:
+  page: https://bus.sysu.edu.cn/Download/qt
+  download: https://bus.sysu.edu.cn/sites/default/files/2023-09/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E7%BA%A2%E8%89%B2%E7%B3%BB.rar
+license: unknown
+redistributable: false
+published: 2023-09
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: archive
+  url: https://bus.sysu.edu.cn/sites/default/files/2023-09/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E7%BA%A2%E8%89%B2%E7%B3%BB.rar

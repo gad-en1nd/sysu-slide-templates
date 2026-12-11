@@ -1,0 +1,25 @@
+id: bus-orange-2024
+name: 管理学院 PPT 模板（橙色）
+unit: 中山大学管理学院
+unit_type: school
+official: official
+category:
+- general
+format: pptx
+aspect: unknown
+colors:
+- 橙
+publisher: 学院官网
+get: direct
+links:
+  page: https://bus.sysu.edu.cn/Download/qt
+  download: https://bus.sysu.edu.cn/sites/default/files/2024-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%E6%A8%A1%E7%89%88-%E6%A9%99%E8%89%B2-%E5%8E%8B%E7%BC%A9%E7%89%88.pptx
+license: unknown
+redistributable: false
+published: 2024-12
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pptx
+  url: https://bus.sysu.edu.cn/sites/default/files/2024-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%E6%A8%A1%E7%89%88-%E6%A9%99%E8%89%B2-%E5%8E%8B%E7%BC%A9%E7%89%88.pptx

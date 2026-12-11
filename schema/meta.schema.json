@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SYSU slide template entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "unit", "unit_type", "official", "category", "format", "get", "links", "license", "redistributable", "added", "status", "verified"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "unit": { "type": "string", "minLength": 1 },
+    "unit_type": { "enum": ["university", "school", "hospital", "institute", "organization"] },
+    "official": { "enum": ["official", "semi-official", "community", "commercial"] },
+    "category": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["general", "defense", "proposal", "academic-report", "course", "party", "anniversary", "institutional"] }
+    },
+    "format": { "enum": ["pptx", "potx", "keynote", "beamer", "typst", "html", "archive"] },
+    "aspect": { "enum": ["16:9", "4:3", "mixed", "unknown"] },
+    "colors": { "type": "array", "items": { "type": "string" } },
+    "publisher": { "type": "string", "description": "发布者：官网、公众号或作者" },
+    "get": { "enum": ["direct", "repo", "online", "follow-to-get", "netdisk", "paid"] },
+    "get_note": { "type": "string" },
+    "links": {
+      "type": "object", "additionalProperties": false, "required": ["page"],
+      "properties": {
+        "page": { "type": "string", "format": "uri" },
+        "download": { "type": "string", "format": "uri" },
+        "mirrors": { "type": "array", "items": { "type": "string", "format": "uri" } }
+      }
+    },
+    "license": { "type": "string", "description": "SPDX 名称，或 unknown / custom" },
+    "license_note": { "type": "string" },
+    "redistributable": { "type": "boolean" },
+    "stars": { "type": ["integer", "null"] },
+    "published": { "type": ["string", "null"], "pattern": "^\\d{4}(-\\d{2})?$" },
+    "added": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "status": { "enum": ["active", "dead", "superseded"] },
+    "verified": { "type": "string", "description": "核实人与日期" },
+    "notes": { "type": "string" },
+    "preview_source": {
+      "description": "make_preview.py 用来生成预览图的来源；省略表示预览待补",
+      "type": "object", "additionalProperties": false, "required": ["type"],
+      "properties": {
+        "type": { "enum": ["pptx", "pdf", "archive", "images", "latex", "typst", "html"] },
+        "url": { "type": "string" },
+        "repo": { "type": "string" },
+        "path": { "type": "string" },
+        "paths": { "type": "array", "items": { "type": "string" } },
+        "engine": { "enum": ["xelatex", "pdflatex", "lualatex"] }
+      }
+    }
+  }
+}

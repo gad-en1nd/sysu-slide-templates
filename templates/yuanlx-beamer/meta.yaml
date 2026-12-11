@@ -1,0 +1,23 @@
+id: yuanlx-beamer
+name: yuanlx27/sysu-beamer-template
+unit: 中山大学
+unit_type: university
+official: community
+category:
+- general
+format: beamer
+aspect: unknown
+publisher: GitHub
+get: repo
+links:
+  page: https://github.com/yuanlx27/sysu-beamer-template
+license: unknown
+redistributable: false
+stars: 0
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pdf
+  repo: yuanlx27/sysu-beamer-template
+  path: pre.pdf

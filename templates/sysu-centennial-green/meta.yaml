@@ -1,0 +1,26 @@
+id: sysu-centennial-green
+name: 百年校庆主题 PPT 模板（绿色）
+unit: 中山大学
+unit_type: university
+official: official
+category:
+- anniversary
+- general
+format: pptx
+aspect: unknown
+colors:
+- 绿
+publisher: 中山大学百年校庆网站
+get: direct
+links:
+  page: https://sysu100.sysu.edu.cn/info/1301/8571.htm
+  download: https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395
+license: unknown
+redistributable: false
+published: 2024-09
+added: '2026-12-11'
+status: active
+verified: Claude 2026-12-11
+preview_source:
+  type: pptx
+  url: https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395
