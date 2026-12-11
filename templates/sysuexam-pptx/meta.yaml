@@ -6,7 +6,7 @@ official: community
 category:
 - general
 format: pptx
-aspect: unknown
+aspect: '4:3'
 colors:
 - 中大绿
 publisher: GitHub

@@ -6,7 +6,7 @@ official: community
 category:
 - general
 format: beamer
-aspect: unknown
+aspect: '16:9'
 publisher: Overleaf
 get: online
 links:

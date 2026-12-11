@@ -7,7 +7,7 @@ category:
 - general
 - academic-report
 format: beamer
-aspect: unknown
+aspect: '16:9'
 publisher: GitHub
 get: repo
 links:

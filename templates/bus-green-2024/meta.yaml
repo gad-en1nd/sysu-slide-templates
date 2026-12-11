@@ -6,7 +6,7 @@ official: official
 category:
 - general
 format: pptx
-aspect: unknown
+aspect: '16:9'
 colors:
 - 绿
 publisher: 学院官网

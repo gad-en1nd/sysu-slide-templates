@@ -6,7 +6,7 @@ official: official
 category:
 - general
 format: archive
-aspect: unknown
+aspect: '4:3'
 colors:
 - 红
 publisher: 学院官网

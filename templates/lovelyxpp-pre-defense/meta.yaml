@@ -6,7 +6,7 @@ official: community
 category:
 - defense
 format: beamer
-aspect: unknown
+aspect: '16:9'
 publisher: GitHub
 get: repo
 links:

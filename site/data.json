@@ -67,7 +67,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -79,7 +79,10 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/84debugger-beamer/preview/cover.webp",
+    "thumb": "templates/84debugger-beamer/preview/thumb.webp"
+   }
   },
   {
    "id": "amazingumi-beamer-report",
@@ -91,7 +94,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -103,7 +106,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/amazingumi-beamer-report/preview/cover.webp",
+    "thumb": "templates/amazingumi-beamer-report/preview/thumb.webp",
+    "pages": "templates/amazingumi-beamer-report/preview/pages.webp"
+   }
   },
   {
    "id": "bus-blue-2020",
@@ -115,7 +122,7 @@
     "general"
    ],
    "format": "archive",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "colors": [
     "蓝"
    ],
@@ -131,7 +138,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/bus-blue-2020/preview/cover.webp",
+    "thumb": "templates/bus-blue-2020/preview/thumb.webp",
+    "pages": "templates/bus-blue-2020/preview/pages.webp"
+   }
   },
   {
    "id": "bus-bluegreen-2020",
@@ -143,7 +154,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "colors": [
     "蓝绿"
    ],
@@ -159,7 +170,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/bus-bluegreen-2020/preview/cover.webp",
+    "thumb": "templates/bus-bluegreen-2020/preview/thumb.webp",
+    "pages": "templates/bus-bluegreen-2020/preview/pages.webp"
+   }
   },
   {
    "id": "bus-green-2024",
@@ -171,7 +186,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "colors": [
     "绿"
    ],
@@ -187,7 +202,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/bus-green-2024/preview/cover.webp",
+    "thumb": "templates/bus-green-2024/preview/thumb.webp",
+    "pages": "templates/bus-green-2024/preview/pages.webp"
+   }
   },
   {
    "id": "bus-orange-2024",
@@ -199,7 +218,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "colors": [
     "橙"
    ],
@@ -215,7 +234,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/bus-orange-2024/preview/cover.webp",
+    "thumb": "templates/bus-orange-2024/preview/thumb.webp",
+    "pages": "templates/bus-orange-2024/preview/pages.webp"
+   }
   },
   {
    "id": "bus-red-2023",
@@ -227,7 +250,7 @@
     "general"
    ],
    "format": "archive",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "colors": [
     "红"
    ],
@@ -243,7 +266,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/bus-red-2023/preview/cover.webp",
+    "thumb": "templates/bus-red-2023/preview/thumb.webp",
+    "pages": "templates/bus-red-2023/preview/pages.webp"
+   }
   },
   {
    "id": "csdn-beamer-timer",
@@ -307,7 +334,7 @@
     "institutional"
    ],
    "format": "archive",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "医院官网",
    "get": "direct",
    "links": {
@@ -321,7 +348,11 @@
    "status": "active",
    "verified": "WorkBuddy 2026-12-11",
    "notes": "“临床观察相关文件”页面第 12 项，附件 105615.rar；业务用途模板，非视觉 VI 模板。",
-   "preview": {}
+   "preview": {
+    "cover": "templates/fah-ethics-review/preview/cover.webp",
+    "thumb": "templates/fah-ethics-review/preview/thumb.webp",
+    "pages": "templates/fah-ethics-review/preview/pages.webp"
+   }
   },
   {
    "id": "kaito-beamer-course",
@@ -358,7 +389,7 @@
     "defense"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -371,7 +402,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "毕业答辩",
-   "preview": {}
+   "preview": {
+    "cover": "templates/lovelyxpp-pre-defense/preview/cover.webp",
+    "thumb": "templates/lovelyxpp-pre-defense/preview/thumb.webp",
+    "pages": "templates/lovelyxpp-pre-defense/preview/pages.webp"
+   }
   },
   {
    "id": "lulietlyan-beamer",
@@ -384,7 +419,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -397,7 +432,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/lulietlyan-beamer/preview/cover.webp",
+    "thumb": "templates/lulietlyan-beamer/preview/thumb.webp",
+    "pages": "templates/lulietlyan-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "modern-sysu-touying",
@@ -409,7 +448,7 @@
     "general"
    ],
    "format": "typst",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -423,7 +462,10 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "Touying",
-   "preview": {}
+   "preview": {
+    "cover": "templates/modern-sysu-touying/preview/cover.webp",
+    "thumb": "templates/modern-sysu-touying/preview/thumb.webp"
+   }
   },
   {
    "id": "nelsoncheung-beamer",
@@ -436,7 +478,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -449,7 +491,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/nelsoncheung-beamer/preview/cover.webp",
+    "thumb": "templates/nelsoncheung-beamer/preview/thumb.webp",
+    "pages": "templates/nelsoncheung-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "overleaf-spa-simple",
@@ -461,7 +507,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "Overleaf",
    "get": "online",
    "links": {
@@ -473,7 +519,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "与 Destiny200424/Beamer_sysu_spa_models 的 simple 版同源",
-   "preview": {}
+   "preview": {
+    "cover": "templates/overleaf-spa-simple/preview/cover.webp",
+    "thumb": "templates/overleaf-spa-simple/preview/thumb.webp",
+    "pages": "templates/overleaf-spa-simple/preview/pages.webp"
+   }
   },
   {
    "id": "overleaf-sysu-beamer",
@@ -485,7 +535,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "Overleaf",
    "get": "online",
    "links": {
@@ -497,7 +547,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "仅从搜索结果确认，可能与 GitHub 仓库重复",
-   "preview": {}
+   "preview": {
+    "cover": "templates/overleaf-sysu-beamer/preview/cover.webp",
+    "thumb": "templates/overleaf-sysu-beamer/preview/thumb.webp",
+    "pages": "templates/overleaf-sysu-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "overleaf-sysu-beamer-unofficial",
@@ -509,7 +563,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "Overleaf",
    "get": "online",
    "links": {
@@ -522,7 +576,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "Overleaf 在线模板，与 yanghw8/sysubeamer-unofficial 同源",
-   "preview": {}
+   "preview": {
+    "cover": "templates/overleaf-sysu-beamer-unofficial/preview/cover.webp",
+    "thumb": "templates/overleaf-sysu-beamer-unofficial/preview/thumb.webp",
+    "pages": "templates/overleaf-sysu-beamer-unofficial/preview/pages.webp"
+   }
   },
   {
    "id": "pptku-proposal-defense",
@@ -636,7 +694,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -648,7 +706,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/qitianyu-beamer/preview/cover.webp",
+    "thumb": "templates/qitianyu-beamer/preview/thumb.webp",
+    "pages": "templates/qitianyu-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "rudykon-verona-beamer",
@@ -661,7 +723,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -674,7 +736,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "Verona 主题，中英文，页脚章节时间轴",
-   "preview": {}
+   "preview": {
+    "cover": "templates/rudykon-verona-beamer/preview/cover.webp",
+    "thumb": "templates/rudykon-verona-beamer/preview/thumb.webp",
+    "pages": "templates/rudykon-verona-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "spa-destiny-beamer",
@@ -687,7 +753,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -700,7 +766,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "多款样式",
-   "preview": {}
+   "preview": {
+    "cover": "templates/spa-destiny-beamer/preview/cover.webp",
+    "thumb": "templates/spa-destiny-beamer/preview/thumb.webp",
+    "pages": "templates/spa-destiny-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "spa-yanghw8-beamer",
@@ -713,7 +783,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -727,7 +797,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "README 声明 CC BY 4.0",
-   "preview": {}
+   "preview": {
+    "cover": "templates/spa-yanghw8-beamer/preview/cover.webp",
+    "thumb": "templates/spa-yanghw8-beamer/preview/thumb.webp",
+    "pages": "templates/spa-yanghw8-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "sysu-centennial-4",
@@ -970,7 +1044,7 @@
     "general"
    ],
    "format": "pptx",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "colors": [
     "中大绿"
    ],
@@ -987,7 +1061,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "中英文各一份，母版制作",
-   "preview": {}
+   "preview": {
+    "cover": "templates/sysuexam-pptx/preview/cover.webp",
+    "thumb": "templates/sysuexam-pptx/preview/thumb.webp",
+    "pages": "templates/sysuexam-pptx/preview/pages.webp"
+   }
   },
   {
    "id": "terrylee-beamer",
@@ -999,7 +1077,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -1011,7 +1089,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/terrylee-beamer/preview/cover.webp",
+    "thumb": "templates/terrylee-beamer/preview/thumb.webp",
+    "pages": "templates/terrylee-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "verywhite-html-defense",
@@ -1039,7 +1121,10 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "HTML 幻灯片，可导出 PPTX",
-   "preview": {}
+   "preview": {
+    "cover": "templates/verywhite-html-defense/preview/cover.webp",
+    "thumb": "templates/verywhite-html-defense/preview/thumb.webp"
+   }
   },
   {
    "id": "yuanlx-beamer",
@@ -1051,7 +1136,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -1063,7 +1148,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/yuanlx-beamer/preview/cover.webp",
+    "thumb": "templates/yuanlx-beamer/preview/thumb.webp",
+    "pages": "templates/yuanlx-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "yuanmk-beamer",
@@ -1075,7 +1164,7 @@
     "general"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -1087,7 +1176,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/yuanmk-beamer/preview/cover.webp",
+    "thumb": "templates/yuanmk-beamer/preview/thumb.webp",
+    "pages": "templates/yuanmk-beamer/preview/pages.webp"
+   }
   },
   {
    "id": "yunjun-netdisk-2026",
@@ -1127,7 +1220,7 @@
     "academic-report"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "4:3",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -1144,7 +1237,11 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "preview": {}
+   "preview": {
+    "cover": "templates/yxnchen-beamer/preview/cover.webp",
+    "thumb": "templates/yxnchen-beamer/preview/thumb.webp",
+    "pages": "templates/yxnchen-beamer/preview/pages.webp"
+   }
   }
  ]
 }
