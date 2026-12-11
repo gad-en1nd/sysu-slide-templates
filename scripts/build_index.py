@@ -27,7 +27,7 @@ def link_cell(m):
 
 def row(d, m):
     rel = d.relative_to(ROOT).as_posix()
-    img = f"[<img src=\"{rel}/preview/thumb.webp\" width=\"200\">]({rel}/preview/cover.webp)" if has_preview(d) else "预览待补"
+    img = f"[<img src=\"{rel}/preview/thumb.webp\" width=\"200\">]({rel}/preview/cover.webp)"
     stars = f" ⭐{m['stars']}" if m.get("stars") is not None else ""
     get = GET[m["get"]] + (f"：{m['get_note']}" if m.get("get_note") else "")
     return (f"| {img} | **{m['name']}**{stars}<br><sub>`{m['id']}`</sub> | {m['unit']} | {OFFICIAL[m['official']]} | "
@@ -35,19 +35,21 @@ def row(d, m):
 
 
 def main():
-    items = [(d, m) for d, m in load_all() if m["status"] != "dead"]
+    alive = [(d, m) for d, m in load_all() if m["status"] != "dead"]
+    # 没有预览图的模板暂不上架：保留 meta.yaml，补齐预览图后自动出现在 README 和图库
+    items = [(d, m) for d, m in alive if has_preview(d)]
+    pending = len(alive) - len(items)
     n = len(items)
     c_off = collections.Counter(m["official"] for _, m in items)
     c_cat = collections.Counter(c for _, m in items for c in m["category"])
     c_fmt = collections.Counter(m["format"] for _, m in items)
-    npv = sum(has_preview(d) for d, _ in items)
 
     out = [
         "# 中山大学演示模板库", "",
         "> 收集中山大学及各学院、附属医院的 PPT / Beamer / Typst 演示模板：答辩、开题、学术汇报、课程展示、校庆……",
         "> 每个模板标注来源和官方程度，并附预览图。", "",
         f"**[🖼 打开图库（可筛选）]({PAGES_URL})** · [提交新模板]({REPO_URL}/issues/new?template=submit-template.yml) · [贡献指南](CONTRIBUTING.md)", "",
-        f"共 **{n}** 个模板，{npv} 个已有预览图。"
+        f"共 **{n}** 个模板，均附预览图。"
         + "；".join(f"{OFFICIAL[k]} {c_off[k]}" for k in OFFICIAL if c_off[k]) + "。", "",
         "用途：" + "、".join(f"{CATEGORY[k]} {v}" for k, v in c_cat.most_common()) + "。"
         + " 格式：" + "、".join(f"{FORMAT[k]} {v}" for k, v in c_fmt.most_common()) + "。", "",
@@ -83,7 +85,7 @@ def main():
               "groups": [{"title": t, "types": list(ts)} for t, ts in GROUPS]}
     (ROOT / "site").mkdir(exist_ok=True)
     (ROOT / "site/data.json").write_text(json.dumps({"labels": labels, "items": data}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"README.md 与 site/data.json 已生成：{n} 个模板，{npv} 个有预览")
+    print(f"README.md 与 site/data.json 已生成：上架 {n} 个，{pending} 个缺预览图暂不上架")
 
 
 if __name__ == "__main__":

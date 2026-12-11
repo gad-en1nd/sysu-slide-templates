@@ -274,58 +274,6 @@
    }
   },
   {
-   "id": "csdn-beamer-timer",
-   "name": "中山大学专属带排练计时功能的LaTeX PPT模板",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "community",
-   "category": [
-    "academic-report"
-   ],
-   "format": "beamer",
-   "aspect": "unknown",
-   "publisher": "CSDN",
-   "get": "paid",
-   "links": {
-    "page": "https://m.blog.csdn.net/weixin_36073714/article/details/148909388"
-   },
-   "license": "unknown",
-   "license_note": "文章 CC 4.0 BY-SA；模板资源在 CSDN 下载页，需积分/会员",
-   "redistributable": false,
-   "published": "2025-11",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "核心文件 beamerthemeSYSU.sty + main.tex，含排练计时功能；文章正文为 AI 风格长文，资源为 CSDN 付费下载。",
-   "preview": {}
-  },
-  {
-   "id": "csdn-final-defense",
-   "name": "中大毕业终期答辩模板-内容多且包含应用-包含母版和主题色.pptx",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "community",
-   "category": [
-    "defense"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "publisher": "CSDN社区",
-   "get": "paid",
-   "links": {
-    "page": "https://bbs.csdn.net/topics/618794177"
-   },
-   "license": "unknown",
-   "license_note": "原创设计，未经同意，请勿转载、商用等，侵权必究",
-   "redistributable": false,
-   "published": "2024-05",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "作者原创，绿色主题，含母版与主题色；另有配套博客 https://blog.csdn.net/qq_41895003/article/details/136987790 。CSDN 下载需积分/会员。",
-   "preview": {}
-  },
-  {
    "id": "fah-ethics-review",
    "name": "12、伦理审查上会PPT模板",
    "unit": "中山大学附属第一医院",
@@ -588,108 +536,6 @@
    }
   },
   {
-   "id": "pptku-proposal-defense",
-   "name": "中山大学 开题报告与毕业答辩PPT模板 学术风课件素材 论文答辩",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "commercial",
-   "category": [
-    "proposal",
-    "defense"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "publisher": "PPT库",
-   "get": "online",
-   "links": {
-    "page": "https://pptku.org/ppt/1986"
-   },
-   "license": "unknown",
-   "license_note": "仅供个人学习研究，禁止商业用途",
-   "redistributable": false,
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "20 页，无需注册登录即可获取下载链接；适配开题、中期检查、毕业答辩。",
-   "preview": {}
-  },
-  {
-   "id": "pptland-intro",
-   "name": "中山大学学校简介PPT模板",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "commercial",
-   "category": [
-    "general"
-   ],
-   "format": "archive",
-   "aspect": "unknown",
-   "publisher": "PPT乐园（第一PPT系）",
-   "get": "online",
-   "links": {
-    "page": "http://pptland.com/zh-cn/ppt/eql1dno9z5"
-   },
-   "license": "unknown",
-   "license_note": "本站除明确标注可商用的素材外，仅供学习研究使用，请勿用于商业用途",
-   "redistributable": false,
-   "published": "2022-12",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "2026-12-11 直链返回 404，需在页面内下载",
-   "preview": {}
-  },
-  {
-   "id": "pptx-cn-academic-defense",
-   "name": "中山大学丨学术风毕业论文答辩PPT模板第一PPT免费模板下载",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "commercial",
-   "category": [
-    "defense"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "publisher": "PPT世界",
-   "get": "online",
-   "links": {
-    "page": "https://www.pptx.cn/39538.html"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "published": "2022-09",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "页面已打开，正文仅显示标题与发布者“演示会员 PPT世界官方素材菌”，模板内容需在站内查看；标题中标注“第一PPT免费模板下载”。",
-   "preview": {}
-  },
-  {
-   "id": "predatorq-beamer",
-   "name": "predatorq/sysu-beamer-theme",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "community",
-   "category": [
-    "general"
-   ],
-   "format": "beamer",
-   "aspect": "unknown",
-   "publisher": "GitHub",
-   "get": "repo",
-   "links": {
-    "page": "https://github.com/predatorq/sysu-beamer-theme"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "stars": 0,
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "Claude 2026-12-11",
-   "notes": "改自 Tuna 模板。2026-12-11 在 CI 中用 xelatex 编译时 xdvipdfmx 报错（pstricks 兼容问题），预览待补",
-   "preview": {}
-  },
-  {
    "id": "qitianyu-beamer",
    "name": "QiTianyu-0403/Beamer-Temlate-for-SYSU",
    "unit": "中山大学",
@@ -809,37 +655,6 @@
    }
   },
   {
-   "id": "sysu-centennial-4",
-   "name": "百年校庆 PPT 模板 4.0",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "semi-official",
-   "category": [
-    "anniversary"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "colors": [
-    "深绿",
-    "白金"
-   ],
-   "publisher": "微信公众号（中大学工）",
-   "get": "follow-to-get",
-   "get_note": "关注“中大学工”公众号，后台回复“山高水长”",
-   "links": {
-    "page": "https://mp.weixin.qq.com/s?__biz=MzU0MTAzMTYyNA==&mid=2247648057&idx=2&sn=abc6fc2de69d2e3b87bcaba63e7b1ac6&chksm=fac7f96dfb722c3e16ae70643921c22668a4887ce4fd899d2f8b52267515ae1bcdb338bacb27"
-   },
-   "license": "unknown",
-   "license_note": "作者特别说明：本期 PPT 模板案例仅是作为一名中大学子对母校百年校庆的致敬，非官方出品 PPT 模板，仅供个人交流学习使用",
-   "redistributable": false,
-   "published": "2024-11",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "由学校官方公众号“中大学工”发布，模板作者为中山大学设备与实验室管理处陈骞老师。后台回复“山高水长”查看完整版。因作者声明非官方出品，是否计入官方库需架构师判断。",
-   "preview": {}
-  },
-  {
    "id": "sysu-centennial-green",
    "name": "百年校庆主题 PPT 模板（绿色）",
    "unit": "中山大学",
@@ -904,96 +719,6 @@
     "thumb": "templates/sysu-centennial-red/preview/thumb.webp",
     "pages": "templates/sysu-centennial-red/preview/pages.webp"
    }
-  },
-  {
-   "id": "sysu-league-collection-2025",
-   "name": "中山大学官方 PPT 模板合集（团委整理）",
-   "unit": "共青团中山大学委员会",
-   "unit_type": "organization",
-   "official": "semi-official",
-   "category": [
-    "general"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "publisher": "微信公众号（中山大学团委）",
-   "get": "follow-to-get",
-   "get_note": "关注“中山大学团委”公众号，发送“PPT”",
-   "links": {
-    "page": "https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "published": "2025-08",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "整理往年“中山大学”公众号发布的模板：康乐剪影、百年中大时代坐标、逸仙魔法学院",
-   "preview": {}
-  },
-  {
-   "id": "sysu-newterm-2025",
-   "name": "2025 年中大新学期 PPT 模板（红 / 绿 / 蓝 / 逸仙魔法学院）",
-   "unit": "中山大学党委宣传部",
-   "unit_type": "university",
-   "official": "official",
-   "category": [
-    "general"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "colors": [
-    "中大红",
-    "中大绿",
-    "蓝"
-   ],
-   "publisher": "微信公众号（中山大学，经腾讯新闻转载）",
-   "get": "follow-to-get",
-   "get_note": "关注“中山大学”公众号，发送“中山大学2025年ppt模版”",
-   "links": {
-    "page": "https://news.qq.com/rain/a/LNK2025030400174200"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "published": "2025-03",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "正文标注来源：中山大学党委宣传部。关注“中山大学”微信公众号发送“中山大学2025年ppt模版”获取网盘链接。含逸仙魔法学院猫头鹰特别款。中山大学官方微博同步宣传：https://weibo.com/1892723783/Pjii48TxX",
-   "preview": {}
-  },
-  {
-   "id": "sysu-newterm-2026",
-   "name": "2026 年中大专属 PPT 模板（绿 / 蓝 / 红）",
-   "unit": "中山大学党委宣传部",
-   "unit_type": "university",
-   "official": "official",
-   "category": [
-    "general",
-    "academic-report",
-    "party"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "colors": [
-    "中大绿",
-    "蓝",
-    "红"
-   ],
-   "publisher": "微信公众号（中大晓萱）",
-   "get": "follow-to-get",
-   "get_note": "关注“中山大学”或“中大晓萱”公众号，后台回复“2026PPT”",
-   "links": {
-    "page": "https://mp.weixin.qq.com/s?__biz=MzkzNDk0Mjc1Ng==&mid=2247488589&idx=1&sn=6b105513bd8922b0e278b286eb8122ab&chksm=c39983f0c0a90b8bd18e67351c8c26f4d416c34f37ceb9b046c76f4ac86f0db73c28641328d8"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "published": "2026-03",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "公众号“中大晓萱”2026-03-12 发布，来源为中山大学党委宣传部。关注“中山大学”或“中大晓萱”公众号后台留言“2026PPT”获取。教学/汇报/展示通用，蓝色面向科研汇报，红色面向党建。羊城晚报转载：https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54004308.html",
-   "preview": {}
   },
   {
    "id": "sysucc-ethics-progress",
@@ -1202,33 +927,6 @@
     "thumb": "templates/yuanmk-beamer/preview/thumb.webp",
     "pages": "templates/yuanmk-beamer/preview/pages.webp"
    }
-  },
-  {
-   "id": "yunjun-netdisk-2026",
-   "name": "2026【完整版 PPT】中山大学 PPT 模板（汇报 / 课题 / 答辩）",
-   "unit": "中山大学",
-   "unit_type": "university",
-   "official": "community",
-   "category": [
-    "academic-report",
-    "defense",
-    "proposal"
-   ],
-   "format": "pptx",
-   "aspect": "unknown",
-   "publisher": "微信公众号（云俊爱学习）",
-   "get": "netdisk",
-   "links": {
-    "page": "https://mp.weixin.qq.com/s?__biz=MzIyNTI4MDIyOA==&mid=2247483807&idx=1&sn=90f627278ced4ba124912313ff769c66&chksm=e9c3e2a9fcd71d72b4b7632fe98a6e2da8e18df4342075ab03bf1d1636f6724fc4c426ba8ab9"
-   },
-   "license": "unknown",
-   "redistributable": false,
-   "published": "2026-07",
-   "added": "2026-12-11",
-   "status": "active",
-   "verified": "WorkBuddy 2026-12-11",
-   "notes": "个人公众号转发的网盘合集，原作者不明",
-   "preview": {}
   },
   {
    "id": "yxnchen-beamer",
