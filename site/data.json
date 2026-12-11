@@ -686,7 +686,7 @@
    "added": "2026-12-11",
    "status": "active",
    "verified": "Claude 2026-12-11",
-   "notes": "改自 Tuna 模板",
+   "notes": "改自 Tuna 模板。2026-12-11 在 CI 中用 xelatex 编译时 xdvipdfmx 报错（pstricks 兼容问题），预览待补",
    "preview": {}
   },
   {

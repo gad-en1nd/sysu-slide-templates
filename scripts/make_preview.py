@@ -138,8 +138,10 @@ def collect_images(meta, work):
             try:
                 run(["latexmk", f"-{s.get('engine', 'xelatex')}", "-interaction=nonstopmode", "-f", os.path.basename(main)], cwd=cwd, timeout=900)
             except subprocess.CalledProcessError:
-                if not os.path.exists(pdf):
-                    raise
+                with open(pdf, "rb") if os.path.exists(pdf) else open(os.devnull, "rb") as fh:
+                    data = fh.read()
+                if not (data.startswith(b"%PDF") and b"%%EOF" in data[-2048:]):
+                    raise  # 没有生成 PDF，或 PDF 不完整
                 print("  latexmk 报错，但已生成 PDF，继续")
         elif t == "typst":
             pdf = os.path.join(work, "out.pdf")
