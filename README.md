@@ -5,7 +5,7 @@
 
 **[🖼 打开图库（可筛选）](https://gad-en1nd.github.io/sysu-slide-templates/)** · [提交新模板](https://github.com/gad-en1nd/sysu-slide-templates/issues/new?template=submit-template.yml) · [贡献指南](CONTRIBUTING.md)
 
-共 **41** 个模板，29 个已有预览图。🟢 官方 12；🟡 半官方 2；🔵 社区 24；⚪ 商业 3。
+共 **41** 个模板，30 个已有预览图。🟢 官方 12；🟡 半官方 2；🔵 社区 24；⚪ 商业 3。
 
 用途：通用 28、学术汇报 10、答辩 6、业务 3、校庆 3、党建 2、开题 2、课程 1。 格式：Beamer 19、PPTX 14、压缩包 6、Typst 1、HTML 1。
 
@@ -38,7 +38,7 @@
 | [<img src="templates/modern-sysu-touying/preview/thumb.webp" width="200">](templates/modern-sysu-touying/preview/cover.webp) | **sysu/modern-sysu-touying** ⭐1<br><sub>`modern-sysu-touying`</sub> | 中山大学 | 🔵 社区 | 通用 | Typst | 代码仓库 | [来源](https://github.com/sysu/modern-sysu-touying) |
 | [<img src="templates/yuanmk-beamer/preview/thumb.webp" width="200">](templates/yuanmk-beamer/preview/cover.webp) | **yuanmk25/SYSU-beammer-theme** ⭐1<br><sub>`yuanmk-beamer`</sub> | 中山大学 | 🔵 社区 | 通用 | Beamer | 代码仓库 | [来源](https://github.com/yuanmk25/SYSU-beammer-theme) |
 | [<img src="templates/amazingumi-beamer-report/preview/thumb.webp" width="200">](templates/amazingumi-beamer-report/preview/cover.webp) | **AmazingUmi/beamerthemeSYSU** ⭐0<br><sub>`amazingumi-beamer-report`</sub> | 中山大学 | 🔵 社区 | 学术汇报 | Beamer | 代码仓库 | [来源](https://github.com/AmazingUmi/beamerthemeSYSU) |
-| 预览待补 | **kaito387/SYSU-Beamer-Theme** ⭐0<br><sub>`kaito-beamer-course`</sub> | 中山大学 | 🔵 社区 | 课程 | Beamer | 代码仓库 | [来源](https://github.com/kaito387/SYSU-Beamer-Theme) |
+| [<img src="templates/kaito-beamer-course/preview/thumb.webp" width="200">](templates/kaito-beamer-course/preview/cover.webp) | **kaito387/SYSU-Beamer-Theme** ⭐0<br><sub>`kaito-beamer-course`</sub> | 中山大学 | 🔵 社区 | 课程 | Beamer | 代码仓库 | [来源](https://github.com/kaito387/SYSU-Beamer-Theme) |
 | [<img src="templates/overleaf-sysu-beamer/preview/thumb.webp" width="200">](templates/overleaf-sysu-beamer/preview/cover.webp) | **SYSU Beamer Template**<br><sub>`overleaf-sysu-beamer`</sub> | 中山大学 | 🔵 社区 | 通用 | Beamer | 在线页面 | [来源](https://cn.overleaf.com/latex/templates/sysu-beamer-template/mjfndzzfcfhn) |
 | 预览待补 | **predatorq/sysu-beamer-theme** ⭐0<br><sub>`predatorq-beamer`</sub> | 中山大学 | 🔵 社区 | 通用 | Beamer | 代码仓库 | [来源](https://github.com/predatorq/sysu-beamer-theme) |
 | [<img src="templates/yuanlx-beamer/preview/thumb.webp" width="200">](templates/yuanlx-beamer/preview/cover.webp) | **yuanlx27/sysu-beamer-template** ⭐0<br><sub>`yuanlx-beamer`</sub> | 中山大学 | 🔵 社区 | 通用 | Beamer | 代码仓库 | [来源](https://github.com/yuanlx27/sysu-beamer-template) |

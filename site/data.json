@@ -365,7 +365,7 @@
     "course"
    ],
    "format": "beamer",
-   "aspect": "unknown",
+   "aspect": "16:9",
    "publisher": "GitHub",
    "get": "repo",
    "links": {
@@ -378,7 +378,11 @@
    "status": "active",
    "verified": "Claude 2026-12-11",
    "notes": "改自 THU-Beamer",
-   "preview": {}
+   "preview": {
+    "cover": "templates/kaito-beamer-course/preview/cover.webp",
+    "thumb": "templates/kaito-beamer-course/preview/thumb.webp",
+    "pages": "templates/kaito-beamer-course/preview/pages.webp"
+   }
   },
   {
    "id": "lovelyxpp-pre-defense",
