@@ -54,11 +54,10 @@ def sort_key(x):
 
 def row(d, m):
     rel = d.relative_to(ROOT).as_posix()
-    img = f"[<img src=\"{rel}/preview/thumb.webp\" width=\"140\">]({rel}/)"
+    img = f"[<img src=\"{rel}/preview/thumb.webp\" width=\"128\">]({rel}/)"
     stars = f" ★{m['stars']}" if m.get("stars") is not None else ""
-    return (f"| {img} | [{m['name']}]({rel}/){stars}<br><sub><code>{m['id']}</code></sub> | {m['unit']} | "
-            f"{OFFICIAL[m['official']]} | {'、'.join(CATEGORY[c] for c in m['category'])} | {FORMAT[m['format']]} | "
-            f"{GET[m['get']]} |")
+    return (f"| {img} | [{m['name']}]({rel}/){stars}<br><sub>{m['unit']} · <code>{m['id']}</code></sub> | "
+            f"{OFFICIAL[m['official']]} | {'<br>'.join(CATEGORY[c] for c in m['category'])} | {FORMAT[m['format']]} |")
 
 
 def record(d, m):
@@ -128,15 +127,15 @@ def main():
         "| 用途 | " + " · ".join(f"{CATEGORY[k]} {v}" for k, v in c_cat.most_common()) + " |",
         "| 格式 | " + " · ".join(f"{FORMAT[k]} {v}" for k, v in c_fmt.most_common()) + " |", "",
         "## 索引", "",
-        "点击名称或缩略图进入记录页，查看完整字段、封面与内页预览。同一单位内按来源、星标排序。", "",
+        "点击名称或缩略图进入记录页，查看获取方式、许可、封面与内页预览。各组内按来源、星标排序。", "",
     ]
     for title, types in GROUPS:
         g = sorted(((d, m) for d, m in items if m["unit_type"] in types), key=sort_key)
         if not g:
             continue
         out += [f"### {title}", "", f"共 {len(g)} 条", "",
-                "| 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取 |",
-                "|:---:|---|---|---|---|---|---|"]
+                "| 预览 | 名称 · 单位 · 编号 | 来源 | 用途 | 格式 |",
+                "|:---:|---|:---:|:---:|:---:|"]
         out += [row(d, m) for d, m in g]
         out.append("")
     out += ["## 字段说明", "", "| 字段 | 取值 | 含义 |", "|---|---|---|"]

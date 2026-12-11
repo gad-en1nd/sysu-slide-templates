@@ -17,58 +17,58 @@
 
 ## 索引
 
-点击名称或缩略图进入记录页，查看完整字段、封面与内页预览。同一单位内按来源、星标排序。
+点击名称或缩略图进入记录页，查看获取方式、许可、封面与内页预览。各组内按来源、星标排序。
 
 ### 全校
 
 共 18 条
 
-| 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取 |
-|:---:|---|---|---|---|---|---|
-| [<img src="templates/sysu-centennial-green/preview/thumb.webp" width="140">](templates/sysu-centennial-green/) | [百年校庆主题 PPT 模板（绿色）](templates/sysu-centennial-green/)<br><sub><code>sysu-centennial-green</code></sub> | 中山大学 | 官方 | 校庆、通用 | PPTX | 直接下载 |
-| [<img src="templates/sysu-centennial-red/preview/thumb.webp" width="140">](templates/sysu-centennial-red/) | [百年校庆主题 PPT 模板（红色）](templates/sysu-centennial-red/)<br><sub><code>sysu-centennial-red</code></sub> | 中山大学 | 官方 | 校庆、通用 | PPTX | 直接下载 |
-| [<img src="templates/sysuexam-pptx/preview/thumb.webp" width="140">](templates/sysuexam-pptx/) | [sysuexam/SYSU-PPT](templates/sysuexam-pptx/) ★79<br><sub><code>sysuexam-pptx</code></sub> | 中山大学 | 社区 | 通用 | PPTX | 代码仓库 |
-| [<img src="templates/yxnchen-beamer/preview/thumb.webp" width="140">](templates/yxnchen-beamer/) | [yxnchen/sysu-beamer-template](templates/yxnchen-beamer/) ★66<br><sub><code>yxnchen-beamer</code></sub> | 中山大学 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/lovelyxpp-pre-defense/preview/thumb.webp" width="140">](templates/lovelyxpp-pre-defense/) | [Lovely-XPP/SYSU-PRE](templates/lovelyxpp-pre-defense/) ★57<br><sub><code>lovelyxpp-pre-defense</code></sub> | 中山大学 | 社区 | 答辩 | Beamer | 代码仓库 |
-| [<img src="templates/nelsoncheung-beamer/preview/thumb.webp" width="140">](templates/nelsoncheung-beamer/) | [Nelson-Cheung/SYSU-beamer-template](templates/nelsoncheung-beamer/) ★54<br><sub><code>nelsoncheung-beamer</code></sub> | 中山大学 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/verywhite-html-defense/preview/thumb.webp" width="140">](templates/verywhite-html-defense/) | [Very-White/sysu_ppt_template](templates/verywhite-html-defense/) ★14<br><sub><code>verywhite-html-defense</code></sub> | 中山大学 | 社区 | 答辩 | HTML | 代码仓库 |
-| [<img src="templates/qitianyu-beamer/preview/thumb.webp" width="140">](templates/qitianyu-beamer/) | [QiTianyu-0403/Beamer-Temlate-for-SYSU](templates/qitianyu-beamer/) ★8<br><sub><code>qitianyu-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 代码仓库 |
-| [<img src="templates/lulietlyan-beamer/preview/thumb.webp" width="140">](templates/lulietlyan-beamer/) | [LulietLyan/SYSU-Beamer](templates/lulietlyan-beamer/) ★7<br><sub><code>lulietlyan-beamer</code></sub> | 中山大学 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/terrylee-beamer/preview/thumb.webp" width="140">](templates/terrylee-beamer/) | [TerryLee77/SYSU-beamer-template](templates/terrylee-beamer/) ★3<br><sub><code>terrylee-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 代码仓库 |
-| [<img src="templates/rudykon-verona-beamer/preview/thumb.webp" width="140">](templates/rudykon-verona-beamer/) | [rudykon/SYSU-PPT](templates/rudykon-verona-beamer/) ★2<br><sub><code>rudykon-verona-beamer</code></sub> | 中山大学 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/84debugger-beamer/preview/thumb.webp" width="140">](templates/84debugger-beamer/) | [84Debugger/SYSU-Beamer](templates/84debugger-beamer/) ★1<br><sub><code>84debugger-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 代码仓库 |
-| [<img src="templates/modern-sysu-touying/preview/thumb.webp" width="140">](templates/modern-sysu-touying/) | [sysu/modern-sysu-touying](templates/modern-sysu-touying/) ★1<br><sub><code>modern-sysu-touying</code></sub> | 中山大学 | 社区 | 通用 | Typst | 代码仓库 |
-| [<img src="templates/yuanmk-beamer/preview/thumb.webp" width="140">](templates/yuanmk-beamer/) | [yuanmk25/SYSU-beammer-theme](templates/yuanmk-beamer/) ★1<br><sub><code>yuanmk-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 代码仓库 |
-| [<img src="templates/amazingumi-beamer-report/preview/thumb.webp" width="140">](templates/amazingumi-beamer-report/) | [AmazingUmi/beamerthemeSYSU](templates/amazingumi-beamer-report/) ★0<br><sub><code>amazingumi-beamer-report</code></sub> | 中山大学 | 社区 | 学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/kaito-beamer-course/preview/thumb.webp" width="140">](templates/kaito-beamer-course/) | [kaito387/SYSU-Beamer-Theme](templates/kaito-beamer-course/) ★0<br><sub><code>kaito-beamer-course</code></sub> | 中山大学 | 社区 | 课程 | Beamer | 代码仓库 |
-| [<img src="templates/overleaf-sysu-beamer/preview/thumb.webp" width="140">](templates/overleaf-sysu-beamer/) | [SYSU Beamer Template](templates/overleaf-sysu-beamer/)<br><sub><code>overleaf-sysu-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 在线页面 |
-| [<img src="templates/yuanlx-beamer/preview/thumb.webp" width="140">](templates/yuanlx-beamer/) | [yuanlx27/sysu-beamer-template](templates/yuanlx-beamer/) ★0<br><sub><code>yuanlx-beamer</code></sub> | 中山大学 | 社区 | 通用 | Beamer | 代码仓库 |
+| 预览 | 名称 · 单位 · 编号 | 来源 | 用途 | 格式 |
+|:---:|---|:---:|:---:|:---:|
+| [<img src="templates/sysu-centennial-green/preview/thumb.webp" width="128">](templates/sysu-centennial-green/) | [百年校庆主题 PPT 模板（绿色）](templates/sysu-centennial-green/)<br><sub>中山大学 · <code>sysu-centennial-green</code></sub> | 官方 | 校庆<br>通用 | PPTX |
+| [<img src="templates/sysu-centennial-red/preview/thumb.webp" width="128">](templates/sysu-centennial-red/) | [百年校庆主题 PPT 模板（红色）](templates/sysu-centennial-red/)<br><sub>中山大学 · <code>sysu-centennial-red</code></sub> | 官方 | 校庆<br>通用 | PPTX |
+| [<img src="templates/sysuexam-pptx/preview/thumb.webp" width="128">](templates/sysuexam-pptx/) | [sysuexam/SYSU-PPT](templates/sysuexam-pptx/) ★79<br><sub>中山大学 · <code>sysuexam-pptx</code></sub> | 社区 | 通用 | PPTX |
+| [<img src="templates/yxnchen-beamer/preview/thumb.webp" width="128">](templates/yxnchen-beamer/) | [yxnchen/sysu-beamer-template](templates/yxnchen-beamer/) ★66<br><sub>中山大学 · <code>yxnchen-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/lovelyxpp-pre-defense/preview/thumb.webp" width="128">](templates/lovelyxpp-pre-defense/) | [Lovely-XPP/SYSU-PRE](templates/lovelyxpp-pre-defense/) ★57<br><sub>中山大学 · <code>lovelyxpp-pre-defense</code></sub> | 社区 | 答辩 | Beamer |
+| [<img src="templates/nelsoncheung-beamer/preview/thumb.webp" width="128">](templates/nelsoncheung-beamer/) | [Nelson-Cheung/SYSU-beamer-template](templates/nelsoncheung-beamer/) ★54<br><sub>中山大学 · <code>nelsoncheung-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/verywhite-html-defense/preview/thumb.webp" width="128">](templates/verywhite-html-defense/) | [Very-White/sysu_ppt_template](templates/verywhite-html-defense/) ★14<br><sub>中山大学 · <code>verywhite-html-defense</code></sub> | 社区 | 答辩 | HTML |
+| [<img src="templates/qitianyu-beamer/preview/thumb.webp" width="128">](templates/qitianyu-beamer/) | [QiTianyu-0403/Beamer-Temlate-for-SYSU](templates/qitianyu-beamer/) ★8<br><sub>中山大学 · <code>qitianyu-beamer</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/lulietlyan-beamer/preview/thumb.webp" width="128">](templates/lulietlyan-beamer/) | [LulietLyan/SYSU-Beamer](templates/lulietlyan-beamer/) ★7<br><sub>中山大学 · <code>lulietlyan-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/terrylee-beamer/preview/thumb.webp" width="128">](templates/terrylee-beamer/) | [TerryLee77/SYSU-beamer-template](templates/terrylee-beamer/) ★3<br><sub>中山大学 · <code>terrylee-beamer</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/rudykon-verona-beamer/preview/thumb.webp" width="128">](templates/rudykon-verona-beamer/) | [rudykon/SYSU-PPT](templates/rudykon-verona-beamer/) ★2<br><sub>中山大学 · <code>rudykon-verona-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/84debugger-beamer/preview/thumb.webp" width="128">](templates/84debugger-beamer/) | [84Debugger/SYSU-Beamer](templates/84debugger-beamer/) ★1<br><sub>中山大学 · <code>84debugger-beamer</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/modern-sysu-touying/preview/thumb.webp" width="128">](templates/modern-sysu-touying/) | [sysu/modern-sysu-touying](templates/modern-sysu-touying/) ★1<br><sub>中山大学 · <code>modern-sysu-touying</code></sub> | 社区 | 通用 | Typst |
+| [<img src="templates/yuanmk-beamer/preview/thumb.webp" width="128">](templates/yuanmk-beamer/) | [yuanmk25/SYSU-beammer-theme](templates/yuanmk-beamer/) ★1<br><sub>中山大学 · <code>yuanmk-beamer</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/amazingumi-beamer-report/preview/thumb.webp" width="128">](templates/amazingumi-beamer-report/) | [AmazingUmi/beamerthemeSYSU](templates/amazingumi-beamer-report/) ★0<br><sub>中山大学 · <code>amazingumi-beamer-report</code></sub> | 社区 | 学术汇报 | Beamer |
+| [<img src="templates/kaito-beamer-course/preview/thumb.webp" width="128">](templates/kaito-beamer-course/) | [kaito387/SYSU-Beamer-Theme](templates/kaito-beamer-course/) ★0<br><sub>中山大学 · <code>kaito-beamer-course</code></sub> | 社区 | 课程 | Beamer |
+| [<img src="templates/overleaf-sysu-beamer/preview/thumb.webp" width="128">](templates/overleaf-sysu-beamer/) | [SYSU Beamer Template](templates/overleaf-sysu-beamer/)<br><sub>中山大学 · <code>overleaf-sysu-beamer</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/yuanlx-beamer/preview/thumb.webp" width="128">](templates/yuanlx-beamer/) | [yuanlx27/sysu-beamer-template](templates/yuanlx-beamer/) ★0<br><sub>中山大学 · <code>yuanlx-beamer</code></sub> | 社区 | 通用 | Beamer |
 
 ### 学院
 
 共 9 条
 
-| 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取 |
-|:---:|---|---|---|---|---|---|
-| [<img src="templates/bus-blue-2020/preview/thumb.webp" width="140">](templates/bus-blue-2020/) | [管理学院 PPT 模板（蓝色系）](templates/bus-blue-2020/)<br><sub><code>bus-blue-2020</code></sub> | 中山大学管理学院 | 官方 | 通用 | 压缩包 | 直接下载 |
-| [<img src="templates/bus-bluegreen-2020/preview/thumb.webp" width="140">](templates/bus-bluegreen-2020/) | [管理学院 PPT 模板（蓝绿系）](templates/bus-bluegreen-2020/)<br><sub><code>bus-bluegreen-2020</code></sub> | 中山大学管理学院 | 官方 | 通用 | PPTX | 直接下载 |
-| [<img src="templates/bus-red-2023/preview/thumb.webp" width="140">](templates/bus-red-2023/) | [管理学院 PPT 模板（红色系·党建）](templates/bus-red-2023/)<br><sub><code>bus-red-2023</code></sub> | 中山大学管理学院 | 官方 | 通用、党建 | 压缩包 | 直接下载 |
-| [<img src="templates/bus-green-2024/preview/thumb.webp" width="140">](templates/bus-green-2024/) | [管理学院 PPT 模板（绿色）](templates/bus-green-2024/)<br><sub><code>bus-green-2024</code></sub> | 中山大学管理学院 | 官方 | 通用 | PPTX | 直接下载 |
-| [<img src="templates/bus-orange-2024/preview/thumb.webp" width="140">](templates/bus-orange-2024/) | [管理学院 PPT 模板（橙色）](templates/bus-orange-2024/)<br><sub><code>bus-orange-2024</code></sub> | 中山大学管理学院 | 官方 | 通用 | PPTX | 直接下载 |
-| [<img src="templates/spa-destiny-beamer/preview/thumb.webp" width="140">](templates/spa-destiny-beamer/) | [Destiny200424/Beamer_sysu_spa_models](templates/spa-destiny-beamer/) ★12<br><sub><code>spa-destiny-beamer</code></sub> | 中山大学物理与天文学院 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/spa-yanghw8-beamer/preview/thumb.webp" width="140">](templates/spa-yanghw8-beamer/) | [yanghw8/sysubeamer-unofficial](templates/spa-yanghw8-beamer/) ★11<br><sub><code>spa-yanghw8-beamer</code></sub> | 中山大学物理与天文学院 | 社区 | 通用、学术汇报 | Beamer | 代码仓库 |
-| [<img src="templates/overleaf-spa-simple/preview/thumb.webp" width="140">](templates/overleaf-spa-simple/) | [Beamer SYSU SPA Simple Model](templates/overleaf-spa-simple/)<br><sub><code>overleaf-spa-simple</code></sub> | 中山大学物理与天文学院 | 社区 | 通用 | Beamer | 在线页面 |
-| [<img src="templates/overleaf-sysu-beamer-unofficial/preview/thumb.webp" width="140">](templates/overleaf-sysu-beamer-unofficial/) | [SYSU Beamer Unofficial Template](templates/overleaf-sysu-beamer-unofficial/)<br><sub><code>overleaf-sysu-beamer-unofficial</code></sub> | 中山大学物理与天文学院 | 社区 | 通用 | Beamer | 在线页面 |
+| 预览 | 名称 · 单位 · 编号 | 来源 | 用途 | 格式 |
+|:---:|---|:---:|:---:|:---:|
+| [<img src="templates/bus-blue-2020/preview/thumb.webp" width="128">](templates/bus-blue-2020/) | [管理学院 PPT 模板（蓝色系）](templates/bus-blue-2020/)<br><sub>中山大学管理学院 · <code>bus-blue-2020</code></sub> | 官方 | 通用 | 压缩包 |
+| [<img src="templates/bus-bluegreen-2020/preview/thumb.webp" width="128">](templates/bus-bluegreen-2020/) | [管理学院 PPT 模板（蓝绿系）](templates/bus-bluegreen-2020/)<br><sub>中山大学管理学院 · <code>bus-bluegreen-2020</code></sub> | 官方 | 通用 | PPTX |
+| [<img src="templates/bus-red-2023/preview/thumb.webp" width="128">](templates/bus-red-2023/) | [管理学院 PPT 模板（红色系·党建）](templates/bus-red-2023/)<br><sub>中山大学管理学院 · <code>bus-red-2023</code></sub> | 官方 | 通用<br>党建 | 压缩包 |
+| [<img src="templates/bus-green-2024/preview/thumb.webp" width="128">](templates/bus-green-2024/) | [管理学院 PPT 模板（绿色）](templates/bus-green-2024/)<br><sub>中山大学管理学院 · <code>bus-green-2024</code></sub> | 官方 | 通用 | PPTX |
+| [<img src="templates/bus-orange-2024/preview/thumb.webp" width="128">](templates/bus-orange-2024/) | [管理学院 PPT 模板（橙色）](templates/bus-orange-2024/)<br><sub>中山大学管理学院 · <code>bus-orange-2024</code></sub> | 官方 | 通用 | PPTX |
+| [<img src="templates/spa-destiny-beamer/preview/thumb.webp" width="128">](templates/spa-destiny-beamer/) | [Destiny200424/Beamer_sysu_spa_models](templates/spa-destiny-beamer/) ★12<br><sub>中山大学物理与天文学院 · <code>spa-destiny-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/spa-yanghw8-beamer/preview/thumb.webp" width="128">](templates/spa-yanghw8-beamer/) | [yanghw8/sysubeamer-unofficial](templates/spa-yanghw8-beamer/) ★11<br><sub>中山大学物理与天文学院 · <code>spa-yanghw8-beamer</code></sub> | 社区 | 通用<br>学术汇报 | Beamer |
+| [<img src="templates/overleaf-spa-simple/preview/thumb.webp" width="128">](templates/overleaf-spa-simple/) | [Beamer SYSU SPA Simple Model](templates/overleaf-spa-simple/)<br><sub>中山大学物理与天文学院 · <code>overleaf-spa-simple</code></sub> | 社区 | 通用 | Beamer |
+| [<img src="templates/overleaf-sysu-beamer-unofficial/preview/thumb.webp" width="128">](templates/overleaf-sysu-beamer-unofficial/) | [SYSU Beamer Unofficial Template](templates/overleaf-sysu-beamer-unofficial/)<br><sub>中山大学物理与天文学院 · <code>overleaf-sysu-beamer-unofficial</code></sub> | 社区 | 通用 | Beamer |
 
 ### 附属医院
 
 共 3 条
 
-| 预览 | 名称 | 单位 | 来源 | 用途 | 格式 | 获取 |
-|:---:|---|---|---|---|---|---|
-| [<img src="templates/fah-ethics-review/preview/thumb.webp" width="140">](templates/fah-ethics-review/) | [伦理审查上会 PPT 模板](templates/fah-ethics-review/)<br><sub><code>fah-ethics-review</code></sub> | 中山大学附属第一医院 | 官方 | 业务 | 压缩包 | 直接下载 |
-| [<img src="templates/sysucc-ethics-progress/preview/thumb.webp" width="140">](templates/sysucc-ethics-progress/) | [伦理会议汇报PPT模板（PD、SAE、研究进展，仅供参考）](templates/sysucc-ethics-progress/)<br><sub><code>sysucc-ethics-progress</code></sub> | 中山大学肿瘤防治中心 | 官方 | 业务 | 压缩包 | 直接下载 |
-| [<img src="templates/sysucc-ethics-review/preview/thumb.webp" width="140">](templates/sysucc-ethics-review/) | [伦理会议汇报PPT模板（初审、复审、修正案，仅供参考）](templates/sysucc-ethics-review/)<br><sub><code>sysucc-ethics-review</code></sub> | 中山大学肿瘤防治中心 | 官方 | 业务 | 压缩包 | 直接下载 |
+| 预览 | 名称 · 单位 · 编号 | 来源 | 用途 | 格式 |
+|:---:|---|:---:|:---:|:---:|
+| [<img src="templates/fah-ethics-review/preview/thumb.webp" width="128">](templates/fah-ethics-review/) | [伦理审查上会 PPT 模板](templates/fah-ethics-review/)<br><sub>中山大学附属第一医院 · <code>fah-ethics-review</code></sub> | 官方 | 业务 | 压缩包 |
+| [<img src="templates/sysucc-ethics-progress/preview/thumb.webp" width="128">](templates/sysucc-ethics-progress/) | [伦理会议汇报PPT模板（PD、SAE、研究进展，仅供参考）](templates/sysucc-ethics-progress/)<br><sub>中山大学肿瘤防治中心 · <code>sysucc-ethics-progress</code></sub> | 官方 | 业务 | 压缩包 |
+| [<img src="templates/sysucc-ethics-review/preview/thumb.webp" width="128">](templates/sysucc-ethics-review/) | [伦理会议汇报PPT模板（初审、复审、修正案，仅供参考）](templates/sysucc-ethics-review/)<br><sub>中山大学肿瘤防治中心 · <code>sysucc-ethics-review</code></sub> | 官方 | 业务 | 压缩包 |
 
 ## 字段说明
 
