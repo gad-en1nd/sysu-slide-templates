@@ -9,6 +9,9 @@ on:
       ids:
         description: "要重新生成的模板 id，空格分隔；留空则只补缺失的"
         required: false
+      extra_packages:
+        description: "额外要装的 apt 包（如个别模板要 texlive-fonts-extra），空格分隔"
+        required: false
 permissions:
   contents: write
   actions: write # 用 GITHUB_TOKEN 推送不会触发其他工作流，所以显式触发图库发布
@@ -26,7 +29,8 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends \
             libreoffice-impress poppler-utils unar fonts-noto-cjk fonts-wqy-microhei \
-            texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended texlive-pstricks texlive-science latexmk
+            texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended texlive-pstricks texlive-science latexmk \
+            ${{ inputs.extra_packages }}
           pip install -r scripts/requirements.txt
       - name: 生成
         run: |

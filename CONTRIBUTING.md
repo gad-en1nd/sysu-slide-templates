@@ -32,7 +32,8 @@
   | `html` | `repo` + `path` | 用无头 Chrome 打印成 PDF |
 
 - **拿不到文件的**（需要关注公众号领取、付费）：可以自己截图，放进 `preview/` 目录，要有 `cover.webp`（1600 px 宽）和 `thumb.webp`（480 px 宽），`pages.webp`（内页拼图）可选。没有截图时会显示“预览待补”。
-- 维护者也可以在 Actions 里手动运行“生成预览图”，指定模板 id 重新生成。
+- 维护者也可以在 Actions 里手动运行“生成预览图”，指定模板 id 重新生成；个别模板缺字体时，在“额外 apt 包”里填 `texlive-fonts-extra` 等。
+- 学校、医院站点可能拦截境外访问，CI 下载不了时，可在本机运行 `make_preview.py`（没有 LibreOffice 时会自动改用 PowerPoint 和 PyMuPDF）后提交预览图。
 
 ## 来源标注规则
 
