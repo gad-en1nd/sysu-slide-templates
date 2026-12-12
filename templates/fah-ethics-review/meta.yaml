@@ -13,7 +13,7 @@ links:
   page: https://www.fahsysu.org.cn/article/12054
   download: https://www.fahsysu.org.cn/sites/1h.prod.sysucloud1.sysu.edu.cn/files/attachments/105615.rar
 license: unknown
-redistributable: false
+redistributable: true
 published: 2016-04
 added: '2026-12-11'
 status: active
@@ -22,3 +22,8 @@ notes: 位于“临床观察相关文件”页面第 12 项（附件 105615.rar�
 preview_source:
   type: archive
   url: https://www.fahsysu.org.cn/sites/1h.prod.sysucloud1.sysu.edu.cn/files/attachments/105615.rar
+archive:
+- label: 压缩包（rar）
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/fah-ethics-review.rar
+  bytes: 966585
+license_note: 仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有

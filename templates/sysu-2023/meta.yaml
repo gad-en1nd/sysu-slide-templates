@@ -19,10 +19,26 @@ get_note: 关注“中山大学团委”公众号，发送“PPT”，在合集�
 links:
   page: https://mp.weixin.qq.com/s?__biz=MzA5NjQzMTUxMA==&mid=2651533328&idx=1&sn=07994a93200d4b2e8c1aee4302c61bd9&chksm=8a68ec28344737c3336c714fb5e88308e4995e2619597a376868f7892b7910bd6fc334397cf1
 license: unknown
-license_note: 文件属性标注“中山大学党委宣传部©”
-redistributable: false
+license_note: 文件属性标注“中山大学党委宣传部©”。仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有
+redistributable: true
 published: 2023-04
 added: '2026-12-12'
 status: active
 verified: Claude 2026-12-12
 notes: 五种配色，每套 21–35 页，16:9。文件属性中的作者为陈柏辰、何佳蕴。
+archive:
+- label: 橙色
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-2023-orange.pptx
+  bytes: 69530963
+- label: 红色
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-2023-red.pptx
+  bytes: 84057669
+- label: 绿色
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-2023-green.pptx
+  bytes: 106751501
+- label: 蓝色
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-2023-blue.pptx
+  bytes: 73222106
+- label: 黑色
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-2023-black.pptx
+  bytes: 97684760

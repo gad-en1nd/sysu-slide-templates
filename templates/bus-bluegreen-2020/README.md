@@ -11,11 +11,20 @@
 | 格式 | PPTX · 4:3 |
 | 配色 | 蓝绿 |
 | 获取 | 直接下载 |
-| 许可 | 未声明 |
+| 许可 | 未声明（仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有） |
 | 发布 | 2020-11 |
 | 收录 | 2026-12-11 |
 | 核实 | 2026-12-11 |
 | 链接 | [来源](https://bus.sysu.edu.cn/Download/qt) · [下载](https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx) |
+| 存档 | 1 个文件，见下方“下载” |
+
+## 下载
+
+以下文件为官方渠道发放的原始文件，存档在本仓库 [Releases](https://github.com/gad-en1nd/sysu-slide-templates/releases/tag/files)，未做修改。
+
+| 文件 | 大小 |
+|---|---|
+| [PPTX](https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/bus-bluegreen-2020.pptx) | 62 MB |
 
 ## 预览
 

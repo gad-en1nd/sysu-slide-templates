@@ -46,7 +46,7 @@
 
 ## 版权
 
-- 默认只收录链接和预览图。只有许可证明确允许再分发（如 MIT、CC0、CC BY）时，才可以把文件放进 `templates/<id>/files/`，并设 `redistributable: true`。
+- 默认只收录链接和预览图。许可证明确允许再分发（如 MIT、CC0、CC BY）的小文件可以放进 `templates/<id>/files/`；学校、学院官方渠道免费发放的模板，原始文件上传到 Releases 的 `files` 标签下（文件名用 `<编号>-<配色>.pptx`），在 `archive` 字段列出。两种情况都要设 `redistributable: true`。
 - 权利人要求下架时，删除对应条目和预览图。
 - 链接失效的不要删除，把 `status` 改成 `dead`（README 和图库会自动隐藏）。有新版取代时，旧版改为 `superseded`。
 

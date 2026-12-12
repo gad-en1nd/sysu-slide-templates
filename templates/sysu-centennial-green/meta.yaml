@@ -16,7 +16,7 @@ links:
   page: https://sysu100.sysu.edu.cn/info/1301/8571.htm
   download: https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395
 license: unknown
-redistributable: false
+redistributable: true
 published: 2024-09
 added: '2026-12-11'
 status: active
@@ -25,3 +25,11 @@ preview_source:
   type: pptx
   url: https://sysu100.sysu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1996655435&wbfileid=13260395
 notes: 另有英文版，收在“中山大学团委”公众号的模板合集里（见 sysu-league-collection-2025）。
+archive:
+- label: 中文版
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-centennial-green-zh.pptx
+  bytes: 111374461
+- label: 英文版
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysu-centennial-green-en.pptx
+  bytes: 79505807
+license_note: 仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有

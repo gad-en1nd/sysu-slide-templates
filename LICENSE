@@ -2,7 +2,7 @@
 
 1. 代码（scripts/、site/、.github/）：MIT License，全文见下。
 2. 元数据（templates/*/meta.yaml、schema/）：CC0 1.0，放弃一切权利，可自由使用。
-3. 预览图（templates/*/preview/）及 templates/*/files/ 中的模板文件：版权归原作者或原单位所有。
+3. 预览图（templates/*/preview/）、templates/*/files/ 及 Releases 中存档的模板文件：版权归原作者或原单位所有。
    预览图仅用于检索展示；模板文件按各自的原许可证使用。权利人可以开 issue 要求下架。
 
 ---

@@ -13,7 +13,7 @@ links:
   page: https://sysucc.org.cn/node/255
   download: https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88PD%E3%80%81SAE%E3%80%81%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip
 license: unknown
-redistributable: false
+redistributable: true
 published: 2021-12
 added: '2026-12-11'
 status: active
@@ -22,3 +22,8 @@ notes: 伦理审查汇报用的业务模板，与初审、复审模板在同一�
 preview_source:
   type: archive
   url: https://www.sysucc.org.cn/sites/cc.prod.sysucloud2.sysu.edu.cn/files/2024-03/%E4%BC%A6%E7%90%86%E4%BC%9A%E8%AE%AE%E6%B1%87%E6%8A%A5PPT%E6%A8%A1%E6%9D%BF%EF%BC%88PD%E3%80%81SAE%E3%80%81%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%EF%BC%8C%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83%EF%BC%89.zip
+archive:
+- label: 压缩包（zip）
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/sysucc-ethics-progress.zip
+  bytes: 27337998
+license_note: 仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有

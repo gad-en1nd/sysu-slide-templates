@@ -30,7 +30,19 @@
     },
     "license": { "type": "string", "description": "SPDX 名称，或 unknown / custom" },
     "license_note": { "type": "string" },
-    "redistributable": { "type": "boolean" },
+    "redistributable": { "type": "boolean", "description": "仓库是否存有模板文件（files/ 目录或 Releases 存档）" },
+    "archive": {
+      "description": "存放在仓库 Releases 里的模板文件，仅限许可允许再分发或官方渠道免费发放的模板",
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["label", "url", "bytes"],
+        "properties": {
+          "label": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https://github.com/gad-en1nd/sysu-slide-templates/releases/download/" },
+          "bytes": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
     "stars": { "type": ["integer", "null"] },
     "published": { "type": ["string", "null"], "pattern": "^\\d{4}(-\\d{2})?$" },
     "added": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },

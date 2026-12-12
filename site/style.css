@@ -64,3 +64,4 @@ footer { color: var(--muted); font-size: 13px; padding: 10px 20px 40px; }
   dialog { padding: 16px; }
 }
 dialog dd.links a { margin-right: 14px; }
+dialog .size { color: var(--muted); font-size: 12px; margin-left: 4px; }

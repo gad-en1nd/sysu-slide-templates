@@ -15,7 +15,7 @@ links:
   page: https://bus.sysu.edu.cn/Download/qt
   download: https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx
 license: unknown
-redistributable: false
+redistributable: true
 published: 2020-11
 added: '2026-12-11'
 status: active
@@ -23,3 +23,8 @@ verified: Claude 2026-12-11
 preview_source:
   type: pptx
   url: https://bus.sysu.edu.cn/sites/default/files/2020-11/%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A2PPT%20%E6%A8%A1%E6%9D%BF-%E8%93%9D%E7%BB%BF%E7%B3%BB.pptx
+archive:
+- label: PPTX
+  url: https://github.com/gad-en1nd/sysu-slide-templates/releases/download/files/bus-bluegreen-2020.pptx
+  bytes: 65160832
+license_note: 仓库 Releases 存档的是官方渠道免费发放的原始文件，版权归原单位所有

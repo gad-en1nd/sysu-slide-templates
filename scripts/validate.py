@@ -20,8 +20,8 @@ for d, m in load_all():
     if m.get("id") in seen:
         errors.append(f"{where}: id 重复")
     seen.add(m.get("id"))
-    if (d / "files").exists() and not m.get("redistributable"):
-        errors.append(f"{where}: 有 files/ 目录，但 redistributable 不是 true")
+    if ((d / "files").exists() or m.get("archive")) and not m.get("redistributable"):
+        errors.append(f"{where}: 存有模板文件（files/ 或 archive），但 redistributable 不是 true")
     if not has_preview(d):
         warnings.append(f"{where}: 还没有预览图" + ("" if m.get("preview_source") else "（无 preview_source，需人工补）"))
 

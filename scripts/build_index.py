@@ -47,6 +47,14 @@ def link_list(m, sep=" · "):
     return sep.join(parts)
 
 
+def size(n):
+    return f"{n / 1024 / 1024:.0f} MB"
+
+
+def archive_list(m, sep=" · "):
+    return sep.join(f"[{a['label']}]({a['url']})（{size(a['bytes'])}）" for a in m.get("archive", []))
+
+
 def sort_key(x):
     m = x[1]
     return (RANK[m["official"]], -(m.get("stars") or 0), m.get("published") or "", m["id"])
@@ -56,7 +64,8 @@ def row(d, m):
     rel = d.relative_to(ROOT).as_posix()
     img = f"[<img src=\"{rel}/preview/thumb.webp\" width=\"128\">]({rel}/)"
     stars = f" ★{m['stars']}" if m.get("stars") is not None else ""
-    return (f"| {img} | [{m['name']}]({rel}/){stars}<br><sub>{m['unit']} · <code>{m['id']}</code></sub> | "
+    arc = f" · [存档]({rel}/#下载)" if m.get("archive") else ""
+    return (f"| {img} | [{m['name']}]({rel}/){stars}<br><sub>{m['unit']} · <code>{m['id']}</code>{arc}</sub> | "
             f"{OFFICIAL[m['official']]} | {'<br>'.join(CATEGORY[c] for c in m['category'])} | {FORMAT[m['format']]} |")
 
 
@@ -81,12 +90,19 @@ def record(d, m):
     if date_of(m):
         rows.append(("核实", date_of(m)))
     rows.append(("链接", link_list(m)))
+    if m.get("archive"):
+        rows.append(("存档", f"{len(m['archive'])} 个文件，见下方“下载”"))
     if m.get("notes"):
         rows.append(("备注", str(m["notes"]).replace("\n", " ")))
     g = group_of(m)
     out = [f"# {m['name']}", "", f"[模板库](../../README.md) / [{g}](../../README.md#{g}) / `{m['id']}`", "",
            "| 字段 | 内容 |", "|---|---|"]
     out += [f"| {k} | {v} |" for k, v in rows]
+    if m.get("archive"):
+        out += ["", "## 下载", "",
+                "以下文件为官方渠道发放的原始文件，存档在本仓库 [Releases](" + REPO_URL + "/releases/tag/files)，未做修改。", "",
+                "| 文件 | 大小 |", "|---|---|"]
+        out += [f"| [{a['label']}]({a['url']}) | {size(a['bytes'])} |" for a in m["archive"]]
     out += ["", "## 预览", "", "**封面**", "", "![封面](preview/cover.webp)", ""]
     if (d / "preview" / "pages.webp").exists():
         out += ["**内页**", "", "![内页](preview/pages.webp)", ""]
@@ -125,7 +141,8 @@ def main():
         "| 单位 | " + " · ".join(f"[{t}](#{t}) {c_grp[t]}" for t, _ in GROUPS if c_grp[t]) + " |",
         "| 来源 | " + " · ".join(f"{OFFICIAL[k]} {c_off[k]}" for k in OFFICIAL if c_off[k]) + " |",
         "| 用途 | " + " · ".join(f"{CATEGORY[k]} {v}" for k, v in c_cat.most_common()) + " |",
-        "| 格式 | " + " · ".join(f"{FORMAT[k]} {v}" for k, v in c_fmt.most_common()) + " |", "",
+        "| 格式 | " + " · ".join(f"{FORMAT[k]} {v}" for k, v in c_fmt.most_common()) + " |",
+        f"| 存档 | {sum(1 for _, m in items if m.get('archive'))} 条记录、{len({a['url'] for _, m in items for a in m.get('archive', [])})} 个文件可在本仓库直接下载 |", "",
         "## 索引", "",
         "点击名称或缩略图进入记录页，查看获取方式、许可、封面与内页预览。各组内按来源、星标排序。", "",
     ]
@@ -148,19 +165,20 @@ def main():
         "## 收录规则", "",
         "- 收录中山大学及所属单位的演示模板，不收录其他院校、独立学院的模板。",
         "- 每条记录须附预览图，暂无预览图的不进入索引。" + (f"目前有 {pending} 条待补预览。" if pending else ""),
-        "- 许可证允许再分发的才转存模板文件，其余只记录来源链接。",
+        "- 许可证允许再分发的，或学校、学院官方渠道免费发放的模板，在 [Releases](" + REPO_URL + "/releases/tag/files) 存档原始文件；其余只记录来源链接。",
         "- 不收录付费模板。", "",
         "## 数据", "",
         "| 内容 | 位置 |", "|---|---|",
         "| 单条记录 | `templates/<编号>/meta.yaml` |",
         "| 预览图 | `templates/<编号>/preview/`：cover（封面）、thumb（缩略图）、pages（内页拼图），WebP 格式 |",
+        f"| 模板文件存档 | [Releases]({REPO_URL}/releases/tag/files)，记录中的 `archive` 字段列出对应文件 |",
         f"| 全量 JSON | [`data.json`]({PAGES_URL}data.json) |",
         "| 字段定义 | `schema/meta.schema.json` |", "",
         f"新增模板请用[提交表单]({SUBMIT_URL})，或按 [CONTRIBUTING.md](CONTRIBUTING.md) 提交 PR。"
         "合并后由 GitHub Actions 校验元数据、生成预览图并更新本页。", "",
         "## 版权", "",
-        "模板版权归原作者或原单位所有，预览图仅用于检索。"
-        f"权利人如不希望被收录，请[提交 issue]({REPO_URL}/issues/new)，核实后下架。"
+        "模板版权归原作者或原单位所有，预览图仅用于检索，存档文件仅供学习、工作使用。"
+        f"权利人如不希望被收录或存档，请[提交 issue]({REPO_URL}/issues/new)，核实后下架。"
         "本仓库代码以 MIT 许可发布，元数据以 CC0 发布，详见 [LICENSE](LICENSE)。", "",
         "## 相关资源", "",
         "- [中山大学视觉形象识别系统（VI）手册](http://home3.sysu.edu.cn/sysuvi/index.html)：校徽、标准色等官方素材，校外访问可能返回 403。",
