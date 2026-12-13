@@ -11,6 +11,11 @@ from common import ROOT
 BASE = "https://gad-en1nd.github.io/sysu-slide-templates/"
 REPO = "https://github.com/gad-en1nd/sysu-slide-templates"
 SITE = "中山大学演示模板库"
+# 搜索引擎站长工具的所有权验证标记，只写在首页；删掉会导致验证失效
+VERIFY = {
+    "google-site-verification": "x2XmZN69IVKYLPVO2P2kLBHQ53_sLmg8YOWzwOfGC6U",
+    "msvalidate.01": "",  # 必应
+}
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 
@@ -19,7 +24,7 @@ def date_of(m):
     return hit.group(0) if hit else str(m["added"])
 
 
-def head(title, desc, url, image, ld, prefix=""):
+def head(title, desc, url, image, ld, prefix="", extra=""):
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
@@ -34,7 +39,7 @@ def head(title, desc, url, image, ld, prefix=""):
 <meta property="og:image" content="{e(image)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{prefix}style.css">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>""" + extra
 
 
 def main(out):
@@ -92,7 +97,7 @@ def main(out):
               {"@type": "ListItem", "position": i + 1, "url": f"{BASE}t/{m['id']}/", "name": m["name"]}
               for i, m in enumerate(items)]}}
     page = (ROOT / "site/index.html").read_text(encoding="utf-8")
-    page = re.sub(r"<head>.*?</head>", lambda _: "<head>\n" + head(title, desc, BASE, BASE + cover0, ld) + "\n</head>",
+    page = re.sub(r"<head>.*?</head>", lambda _: "<head>\n" + head(title, desc, BASE, BASE + cover0, ld, extra="".join(f'\n<meta name="{k}" content="{e(v)}">' for k, v in VERIFY.items() if v)) + "\n</head>",
                   page, count=1, flags=re.S)
     page = page.replace('<ul class="stats" id="stats"></ul>', f'<ul class="stats" id="stats">{stats}</ul>', 1)
     page = page.replace('<span id="count"></span>', f'<span id="count">共 {len(items)} 个模板</span>', 1)
