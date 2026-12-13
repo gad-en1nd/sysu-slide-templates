@@ -1,0 +1,10 @@
+[Unit]
+Description=每 15 分钟同步一次中大演示模板库镜像站
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=15min
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

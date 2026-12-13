@@ -1,0 +1,21 @@
+[Unit]
+Description=同步中大演示模板库镜像站（sysuppt.gaden1nd.cn）
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=sysuppt
+Group=sysuppt
+UMask=0022
+Environment=HOME=/var/lib/sysuppt
+ExecStart=/usr/local/bin/sysuppt-sync
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ReadWritePaths=/var/lib/sysuppt /srv/sysuppt-www
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+TimeoutStartSec=300

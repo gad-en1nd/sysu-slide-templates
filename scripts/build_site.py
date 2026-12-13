@@ -1,5 +1,9 @@
-"""把 site/ 组装成可发布的静态站点（GitHub Pages 用），输出目录不入库。
-用法：python scripts/build_site.py _site
+"""把 site/ 组装成可发布的静态站点，输出目录不入库。
+用法：python scripts/build_site.py _site                   # GitHub Pages（主地址）
+      SITE_MIRROR=1 python scripts/build_site.py <目录>      # 自有域名镜像，给百度收录
+
+主地址是 GitHub Pages。GitHub 屏蔽百度爬虫，所以在 sysuppt.gaden1nd.cn 另放一份：
+镜像每页声明自己为正式地址（百度只认它），并对 Google、必应声明 noindex，避免和主地址抢。
 
 - index.html：直接写入统计和全部卡片，搜索引擎不执行 JS 也能读到；app.js 加载后接管筛选。
 - t/<编号>/index.html：每个模板一个静态页，带独立标题、描述、分享卡片和结构化数据。
@@ -8,14 +12,20 @@
 import html, json, pathlib, re, shutil, sys
 from common import ROOT
 
-BASE = "https://gad-en1nd.github.io/sysu-slide-templates/"
+import os
+MIRROR = os.environ.get("SITE_MIRROR") == "1"
+BASE = "https://sysuppt.gaden1nd.cn/" if MIRROR else "https://gad-en1nd.github.io/sysu-slide-templates/"
 REPO = "https://github.com/gad-en1nd/sysu-slide-templates"
 SITE = "中山大学演示模板库"
 # 搜索引擎站长工具的所有权验证标记，只写在首页；删掉会导致验证失效
 VERIFY = {
+    "baidu-site-verification": "",  # 百度搜索资源平台
+} if MIRROR else {
     "google-site-verification": "x2XmZN69IVKYLPVO2P2kLBHQ53_sLmg8YOWzwOfGC6U",
     "msvalidate.01": "9EEC0C9A2D82FE4D61A0036E08D1D9C1",  # 必应
 }
+# 镜像不让 Google、必应收录（它们收主地址）
+ROBOTS = '\n<meta name="googlebot" content="noindex">\n<meta name="bingbot" content="noindex">' if MIRROR else ""
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 
@@ -39,7 +49,7 @@ def head(title, desc, url, image, ld, prefix="", extra=""):
 <meta property="og:image" content="{e(image)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{prefix}style.css">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>""" + extra
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>""" + ROBOTS + extra
 
 
 def main(out):
@@ -188,6 +198,8 @@ def main(out):
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n",
         encoding="utf-8")
+    if MIRROR:  # 镜像在域名根目录，robots.txt 才有效
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     print(f"站点已输出到 {out}：首页 + {len(items)} 个模板页 + sitemap.xml")
 
 
