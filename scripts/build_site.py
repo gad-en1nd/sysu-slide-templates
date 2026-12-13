@@ -14,7 +14,7 @@ SITE = "中山大学演示模板库"
 # 搜索引擎站长工具的所有权验证标记，只写在首页；删掉会导致验证失效
 VERIFY = {
     "google-site-verification": "x2XmZN69IVKYLPVO2P2kLBHQ53_sLmg8YOWzwOfGC6U",
-    "msvalidate.01": "",  # 必应
+    "msvalidate.01": "9EEC0C9A2D82FE4D61A0036E08D1D9C1",  # 必应
 }
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
