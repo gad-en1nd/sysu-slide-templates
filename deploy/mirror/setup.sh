@@ -1,5 +1,5 @@
 #!/bin/bash
-# 在服务器上以 root 运行一次（幂等）：sudo bash setup.sh
+# 在服务器上以 root 运行一次（幂等）：sudo bash setup.sh   （--no-tls：只装同步，先不配证书和 Nginx）
 # 前提：sysuppt.gaden1nd.cn 已解析到本机；阿里云解析子账号（/etc/nanshan/dns.env）有 gaden1nd.cn 权限。
 # 不碰其他站点：只新增 sysuppt 用户、/var/lib/sysuppt、/srv/sysuppt-www、30-sysuppt.conf 和自己的证书。
 set -euo pipefail
@@ -18,6 +18,7 @@ install -m 644 sysuppt-sync.service sysuppt-sync.timer /etc/systemd/system/
 systemctl daemon-reload
 systemctl start sysuppt-sync
 systemctl enable --now sysuppt-sync.timer
+[ "${1:-}" = "--no-tls" ] && { echo "已装同步（未配证书和 Nginx）"; exit 0; }
 
 if [ ! -s /etc/nginx/ssl/$D.crt ]; then
   /root/.acme.sh/acme.sh --issue --dns dns_ali -d $D --keylength ec-256 >/root/sysuppt-acme.log 2>&1 || { tail -20 /root/sysuppt-acme.log; exit 1; }
