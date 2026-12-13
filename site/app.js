@@ -66,7 +66,7 @@
     document.getElementById("count").textContent = filtered ? `筛选结果 ${list.length} / ${items.length}` : `共 ${items.length} 个模板`;
     reset.hidden = !filtered;
     grid.innerHTML = list.length ? list.map((m) => `
-      <button class="card" type="button" data-id="${esc(m.id)}">
+      <a class="card" href="t/${esc(m.id)}/" data-id="${esc(m.id)}">
         <div class="thumb"><img loading="lazy" src="${esc(m.preview.thumb)}" alt="${esc(m.name)} 封面"></div>
         <div class="meta">
           <h3 title="${esc(m.name)}">${esc(m.name)}</h3>
@@ -78,7 +78,7 @@
             ${m.archive ? `<span class="tag">可下载</span>` : ""}
           </div>
         </div>
-      </button>`).join("") : `<p class="empty">没有符合条件的模板</p>`;
+      </a>`).join("") : `<p class="empty">没有符合条件的模板</p>`;
   }
   document.getElementById("q").oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); render(); };
   document.getElementById("sort").onchange = (e) => { state.sort = e.target.value; render(); };
@@ -95,7 +95,8 @@
   dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
   grid.addEventListener("click", (e) => {
     const card = e.target.closest(".card");
-    if (!card) return;
+    if (!card || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
     const m = items.find((x) => x.id === card.dataset.id);
     const L = m.links;
     const links = [`<a href="${esc(L.page)}" target="_blank" rel="noopener">来源页面</a>`];
@@ -103,6 +104,7 @@
     (L.mirrors || []).forEach((u, i) => links.push(`<a href="${esc(u)}" target="_blank" rel="noopener">镜像 ${i + 1}</a>`));
     const arc = (m.archive || []).map((x) => `<a href="${esc(x.url)}">${esc(x.label)}</a><span class="size">${Math.round(x.bytes / 1048576)} MB</span>`).join("<br>");
     const record = `https://github.com/gad-en1nd/sysu-slide-templates/tree/main/templates/${encodeURIComponent(m.id)}`;
+    links.push(`<a href="t/${encodeURIComponent(m.id)}/">单独页面</a>`);
     links.push(`<a href="${record}" target="_blank" rel="noopener">记录页</a>`);
     document.getElementById("detail-body").innerHTML = `
       <h2>${esc(m.name)}</h2>

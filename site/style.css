@@ -65,3 +65,16 @@ footer { color: var(--muted); font-size: 13px; padding: 10px 20px 40px; }
 }
 dialog dd.links a { margin-right: 14px; }
 dialog .size { color: var(--muted); font-size: 12px; margin-left: 4px; }
+a.card { text-decoration: none; }
+header.slim { padding: 14px 0; }
+header.slim .home { color: #fff; font-weight: 600; font-size: 17px; text-decoration: none; }
+.detail-page { max-width: 980px; padding-top: 18px; padding-bottom: 20px; }
+.crumb { font-size: 13px; color: var(--muted); }
+.detail-page h1 { font-size: 24px; line-height: 1.4; margin: 6px 0 4px; }
+.detail-page h2 { margin: 22px 0 6px; font-size: 13px; color: var(--muted); font-weight: 600; }
+.detail-page img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.facts { display: grid; grid-template-columns: 48px 1fr; gap: 6px 14px; margin: 12px 0 0; font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; word-break: break-all; }
+.facts .links a { margin-right: 14px; }
+.facts .size { color: var(--muted); font-size: 12px; margin-left: 4px; }

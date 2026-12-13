@@ -1,6 +1,6 @@
 # 中山大学演示模板库
 
-中山大学及所属学院、附属医院的演示文稿模板索引，收录 PPT、Beamer、Typst 等格式，覆盖答辩、开题、学术汇报、课程与校庆等用途。
+中山大学及所属学院、附属医院的 PPT 模板索引，同时收录 Beamer、Typst 等格式，覆盖毕业答辩、开题、学术汇报、课程与校庆等用途。
 
 ![模板 34](https://img.shields.io/badge/%E6%A8%A1%E6%9D%BF-34-005826?style=flat-square) ![单位 7](https://img.shields.io/badge/%E5%8D%95%E4%BD%8D-7-005826?style=flat-square) ![官方 13](https://img.shields.io/badge/%E5%AE%98%E6%96%B9-13-005826?style=flat-square) ![更新 2026-12-12](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--12-555555?style=flat-square) ![元数据 CC0](https://img.shields.io/badge/%E5%85%83%E6%95%B0%E6%8D%AE-CC0-555555?style=flat-square)
 
