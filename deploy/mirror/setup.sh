@@ -10,7 +10,7 @@ rpm -q git >/dev/null || dnf -y -q install git
 rpm -q python3-pyyaml >/dev/null || dnf -y -q install python3-pyyaml
 id sysuppt >/dev/null 2>&1 || useradd --system --no-create-home --shell /sbin/nologin sysuppt
 install -d -o sysuppt -g sysuppt -m 755 /var/lib/sysuppt /srv/sysuppt-www /srv/sysuppt-www/releases
-semanage fcontext -l | grep -q '^/srv/sysuppt-www' || semanage fcontext -a -t httpd_sys_content_t '/srv/sysuppt-www(/.*)?'
+semanage fcontext -l | grep '^/srv/sysuppt-www' >/dev/null || semanage fcontext -a -t httpd_sys_content_t '/srv/sysuppt-www(/.*)?'
 restorecon -R /srv/sysuppt-www
 
 install -m 755 sysuppt-sync.sh /usr/local/bin/sysuppt-sync
