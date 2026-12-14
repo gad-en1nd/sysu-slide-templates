@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 _site/
 linkcheck.md
+.agy-runs/
+.codex-runs/
