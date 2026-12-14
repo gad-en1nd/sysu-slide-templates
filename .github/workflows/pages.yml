@@ -24,3 +24,6 @@ jobs:
         with: { path: _site }
       - id: d
         uses: actions/deploy-pages@v4
+      - name: 通知搜索引擎（IndexNow，失败不影响发布）
+        continue-on-error: true
+        run: python scripts/indexnow.py _site/sitemap.xml

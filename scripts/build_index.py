@@ -133,6 +133,9 @@ def main():
     out = [
         "# 中山大学演示模板库", "",
         "中山大学及所属学院、附属医院的 PPT 模板索引，同时收录 Beamer、Typst 等格式，覆盖毕业答辩、开题、学术汇报、课程与校庆等用途。", "",
+        f"*English:* an index of Sun Yat-sen University (SYSU) presentation templates (PowerPoint, Beamer/LaTeX, Typst) "
+        f"from the university, its schools and affiliated hospitals, with source, license and previews. "
+        f"Browse the [gallery]({PAGES_URL}) or read [llms.txt]({PAGES_URL}llms.txt).", "",
         " ".join([badge("模板", n), badge("单位", units), badge("官方", c_off["official"]),
                   badge("更新", updated, "555555"), badge("元数据", "CC0", "555555")]), "",
         f"[图库检索]({PAGES_URL}) · [提交模板]({SUBMIT_URL}) · [字段说明](#字段说明) · [数据](#数据) · [贡献指南](CONTRIBUTING.md)", "",
